@@ -1,0 +1,38 @@
+# Meridian Reserve Committee Review
+
+**Student analyst** — Oladapo Olaniyan
+
+**AI use** — OpenAI Codex assisted with design, implementation, baseline checks, and draft documentation. Purdue GenAI Studio's `gpt-oss:120b` proposed the gross-margin monitoring check documented in the validation record.
+
+**Ownership and educational use** — The final analysis and decision require Oladapo Olaniyan’s independent review and approval. This course simulation is for education and provides no investment advice.
+
+## Run the app
+
+From the repository root with Python 3.10 or later:
+
+```text
+python -m pip install -r projects/capstone/requirements.txt
+python projects/capstone/app.py
+```
+
+Open [Meridian Reserve Committee Review](http://127.0.0.1:8765/). Press Ctrl+C to stop. Retain the repository layout because the app reads the Project 1 valuation snapshot and imports the Project 2 optimizer and mandate.
+
+```text
+python projects/capstone/decision.py
+python -m unittest discover -s projects/capstone -p "test_*.py"
+```
+
+## Evidence review
+
+Set `GENAI_API_KEY` and `GENAI_MODEL` in the launch process environment using an authorized [Purdue GenAI Studio account and model](https://docs.rcac.purdue.edu/services/genai/api/). In the app, select **Run Purdue GenAI review** and retain the exact prompt, raw response, model ID, interaction date, and analyst disposition. The request sends only two Project 1 scenario narratives. The manual route accepts the raw model response against the same prompt and guard when the API route fails. Record why the manual route was used. Keep API keys out of Git and browser form fields.
+
+The AI proposes a monitoring check grounded in the historical downside narrative. The guard requires a matching source ID, quote, and monitoring topic. The topic determines whether the app requests comparable volumes, margin reconciliation, or working-capital turnover for committee review. The analyst verifies the interpretation and proposed falsification check. Missing or unsupported evidence leaves decision-use approval deferred.
+
+The app includes a historical isolated shock and matched VT-versus-PEP comparisons with explicit funding costs. It displays the candidate's annual return hurdle separately from the instantaneous scenario shocks.
+
+## Review materials
+
+- [Decision memo draft](docs/decision-memo.md)
+- [Validation and AI-use record](docs/validation-and-ai-use.md)
+- [Launch-post draft](docs/launch-post.md)
+- [Submission manifest draft](manifest.md)

@@ -1,0 +1,27 @@
+# Decision memo · Meridian Foundation Reserve
+
+**AI use** — OpenAI Codex assisted with the integration, baseline testing, and this draft. Purdue GenAI Studio's `gpt-oss:120b` proposed a gross-margin monitoring check. The validation record documents the challenge to its interpretation.
+
+**Ownership and educational use** — Draft for independent verification and approval by Oladapo Olaniyan. The final analysis and decision are the student analyst’s responsibility. This is a course simulation for education and provides no investment advice.
+
+## Committee action
+
+**Keep PepsiCo on watch and retain the modeled reserve baseline.** The 52% VT, 40% LQD, 8% IEF mix passes the six Project 2 baseline checks. Its modeled expected return is 6.504% against a 6.50% hurdle, a margin of only 0.4 basis points before any incremental cost. Its modeled annualized volatility is 9.300%, and its 8% reserve-eligible sleeve is above the 3% minimum.
+
+The October 5, 2026, historical PEP close was $125.65. The Project 1 low, base, and high DCF cases imply $76.12, $117.29, and $170.22 per diluted share. Moving 2% of the $100 million portfolio from VT to PEP would produce an incremental modeled loss of approximately **$788,361**, or **0.788%** of the reserve, if PEP repriced to the low case and VT and other sleeves held flat. The 2% direct position meets the 8% issuer cap on its own. PEP has no sleeve in the configured universe, and the stress calculation establishes neither total look-through issuer exposure nor candidate compliance.
+
+| PEP case | Illustrative VT move | Retain VT | Fund PEP from VT | Fund less retain |
+| --- | ---: | ---: | ---: | ---: |
+| Low | −20% | −10.40% | −10.79% | −$393,361 |
+| Base | 0% | 0.00% | −0.14% | −$138,003 |
+| High | +15% | +7.80% | +8.20% | +$404,372 |
+
+The matched comparison holds bonds and bills flat and charges the PEP alternative an illustrative 25 bp round-trip cost on the reallocated capital ($5,000). In the low PEP case, VT would have to fall about 39.67% for the alternatives to tie. The high case favors PEP within the scenario, while eligibility still blocks the trade. The pro forma PEP sleeve would need at least **7.80% annual expected return before incremental annual costs** to clear the return hurdle using the existing assumptions for the other sleeves. The DCF shocks are instantaneous and cannot supply that annual estimate.
+
+## System recommendation
+
+**Defer approval for decision use.** Use the prototype to show the magnitude of historical downside and to frame the evidence the committee needs. Before reconsidering the trade, require a written universe decision, current and reconciled valuation inputs, candidate return and covariance estimates, liquidity evidence, transaction costs, and issuer exposure including overlap through VT. Review these under the five-year return objective and the short-term liquidity and payout requirements.
+
+Revisit system approval after the AI monitoring claim has been independently checked against comparable disclosures, the locked change test has been completed, and a clean reviewer can reproduce the result. The AI-selected premise determines what the committee requests next: comparable unit volume, a gross-margin reconciliation, or working-capital turnover. The threshold for revisiting the trade is a candidate portfolio that clears the mandate on credible inputs and whose downside the committee explicitly accepts.
+
+The DCF is a working historical artifact with assumption risk. The scenario is an instantaneous isolated repricing, with no modeled probability, dividends, fees, or correlations during the shock. Its result cannot establish present value at today’s price, portfolio volatility with PEP, or actual realized loss.
