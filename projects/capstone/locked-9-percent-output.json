@@ -1,0 +1,81 @@
+{
+  "valuation": {
+    "as_of": "2026-10-05",
+    "reference_close": 125.65,
+    "values": {
+      "low": 76.1212040926796,
+      "base": 117.29407295549585,
+      "high": 170.21629156795427
+    },
+    "valuation_status": "WORKING / NOT SUBMISSION READY",
+    "valuation_sha256": "80dec212e6d40ea1c122baae7ef755a5e1e8e581e17b3d53fef6f35e080f6ec0",
+    "price_source": "https://stockanalysis.com/stocks/pep/history/"
+  },
+  "decision": {
+    "baseline_weights": {
+      "BIL": 0,
+      "IEF": 0.08,
+      "LQD": 0.4,
+      "VT": 0.52
+    },
+    "baseline_expected_return": 0.06504000000000001,
+    "baseline_volatility": 0.09300460203667343,
+    "baseline_reserve_weight": 0.08,
+    "baseline_mandate": "PASS",
+    "candidate_weights": {
+      "BIL": 0,
+      "IEF": 0.08,
+      "LQD": 0.4,
+      "VT": 0.43000000000000005,
+      "PEP": 0.09
+    },
+    "direct_issuer_cap_pass": false,
+    "configured_universe_contains_pep": false,
+    "pep_downside_shock": -0.3941806279929996,
+    "reserve_impact": -0.03547625651936996,
+    "reserve_impact_dollars": -3547625.6519369963,
+    "trade_cost_bps_on_reallocated_capital": 25,
+    "matched_scenarios": {
+      "low": {
+        "vt_move": -0.2,
+        "pep_move": -0.3941806279929996,
+        "retain_return": -0.10400000000000001,
+        "fund_return": -0.12170125651936997,
+        "incremental_dollars": -1770125.6519369963,
+        "break_even_vt_move": -0.3966806279929996,
+        "preferred_in_scenario": "Retain VT"
+      },
+      "base": {
+        "vt_move": 0,
+        "pep_move": -0.06650160799446203,
+        "retain_return": 0,
+        "fund_return": -0.006210144719501582,
+        "incremental_dollars": -621014.4719501582,
+        "break_even_vt_move": -0.06900160799446203,
+        "preferred_in_scenario": "Retain VT"
+      },
+      "high": {
+        "vt_move": 0.15,
+        "pep_move": 0.35468596552291487,
+        "retain_return": 0.078,
+        "fund_return": 0.09619673689706235,
+        "incremental_dollars": 1819673.6897062345,
+        "break_even_vt_move": 0.35218596552291487,
+        "preferred_in_scenario": "Fund PEP"
+      }
+    },
+    "candidate_required_pep_annual_return_before_cost": 0.07955555555555542,
+    "baseline_return_cushion_bps": 0.4000000000001225,
+    "candidate_checks": {
+      "Long-only and fully funded": "Pass",
+      "Reserve buffer": "Pass",
+      "Direct issuer limit": "Fail",
+      "Configured investment universe": "Blocked",
+      "Total look-through issuer exposure": "Unverified",
+      "Net annual return": "Unverified",
+      "Five-day liquidity": "Unverified",
+      "Portfolio volatility": "Unverified"
+    },
+    "action": "Keep PEP on watch. Retain the modeled baseline."
+  }
+}

@@ -44,13 +44,13 @@ Oladapo supplied the following response from the Purdue GenAI Studio API after c
 
 **Challenge and disposition.** Keep gross margin as the monitoring topic. Revise the AI's claim that a flat or improving quarterly margin falsifies the mechanism. Pricing or productivity could offset input-cost pressure, and an unmatched quarter could mix seasonality or different reporting scope into the result. The committee should request comparable-period gross margins and reconcile the movement to disclosed pricing, product mix, input costs, and productivity. Flat or improving margin weakens the modeled compression premise. If the reconciliation is unavailable, mark the causal mechanism unresolved and defer reliance on it for decision use. This challenge concerns how to interpret future evidence.
 
-## Locked Changed-Input Record · pending before the experiment
+## Locked Changed-Input Record
 
-Oladapo selects one material input and writes the prediction independently with AI off. Record the old and new values and units, the expected direction and magnitude where justified, and the predicted committee decision effect. Commit the prediction to GitHub before executing the changed-input case. Then record the immutable prediction commit, run command, actual result, actual decision effect, and explanation of any divergence. No changed-input run has been performed for this record.
+Oladapo supplied the prediction statements below. Codex suggested scenario options and asked follow-up questions, then transcribed Oladapo's answers verbatim. The prediction was [committed to GitHub and verified before the run](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/faf0ea0cfc3091eb9aa252e36a94125ebfb86f74/projects/capstone/docs/validation-and-ai-use.md).
 
 If using the scenario weight as the locked input, the runner accepts `python projects/capstone/decision.py --weight-percent <locked-value>`. Its default is the 2% baseline. The known-answer and failure tests above exercise the baseline and input contract independently of the locked experiment.
 
-### Student prediction · awaiting GitHub commit
+### Student prediction · frozen before the run
 
 Selected input: hypothetical PepsiCo allocation funded from VT, from 2% to 9%. All other scenario inputs are held fixed.
 
@@ -62,4 +62,16 @@ Oladapo Olaniyan's answers, recorded verbatim:
 - Low-case loss relative to the 2% baseline: “i expect it to be smaller based on how a small amount is at the start”
 - Condition on investing: “better valuation”
 
-The prediction has yet to be locked on GitHub.
+### Actual result · December 2, 2026
+
+Run from the repository root: `python projects/capstone/decision.py --weight-percent 9`. The run used the same valuation snapshot and scenario assumptions as the 2% comparison. [Raw 9% output](locked-9-percent-output.json) and [2% output](baseline-output.json).
+
+| Measure | 2% candidate | 9% candidate |
+| --- | ---: | ---: |
+| Matched low case, fund PEP less retain VT | −$393,361 | −$1,770,126 |
+| Matched high case, fund PEP less retain VT | +$404,372 | +$1,819,674 |
+| Direct issuer cap | Pass | Fail |
+
+**Comparison with the prediction.** The matched low-case loss was larger, rather than smaller as predicted. The high-case scenario gain grew as anticipated. Both dollar differences scale with the funded position because the PEP and VT shocks and the cost per dollar are fixed. The direct issuer check failed because the 9% proposed weight exceeds the 8% cap by 1 percentage point.
+
+**Decision effect.** Retain the modeled reserve baseline and keep PEP on watch. The 9% proposal adds an issuer-cap breach to the existing eligibility blocker. Better valuation could prompt another review of the investment case, but it would leave both mandate requirements in force.
