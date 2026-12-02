@@ -1,14 +1,14 @@
 # Capstone submission manifest · Oladapo Olaniyan
 
-Working manifest. Replace local repository paths with links pinned to the submission commit after verifying access. Add video URLs, actual durations, timestamp indices, transcript links, and logged-out access results after recording.
+Working manifest. The written evidence links are pinned to the capstone commit containing the completed locked experiment. Add video URLs, actual durations, timestamp indices, corrected transcript links, and reviewer access results after recording.
 
 | Item | Repository path or status |
 | --- | --- |
-| 1. Repository and reviewer access | [Coursework repository](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications). Capstone commit and reviewer access pending. |
+| 1. Repository and reviewer access | [Capstone snapshot](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/tree/751eeb7654e3ccd24d14a5107a2a28024e064b41/projects/capstone). Reviewer access pending. |
 | 2. Research evolution | Course architecture exempts the capstone. Editions A and B are personal records. |
-| 3. Decision memo | [Local draft](docs/decision-memo.md) |
-| 4. Validation and AI use | [Local draft](docs/validation-and-ai-use.md) |
-| 5. Runnable repository evidence | [Run instructions](README.md) and [baseline output](baseline-output.json) |
+| 3. Decision memo | [Decision memo](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/751eeb7654e3ccd24d14a5107a2a28024e064b41/projects/capstone/docs/decision-memo.md) |
+| 4. Validation and AI use | [Validation and AI-use record](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/751eeb7654e3ccd24d14a5107a2a28024e064b41/projects/capstone/docs/validation-and-ai-use.md), [locked run output](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/751eeb7654e3ccd24d14a5107a2a28024e064b41/projects/capstone/locked-9-percent-output.json) |
+| 5. Runnable repository evidence | [Run instructions](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/751eeb7654e3ccd24d14a5107a2a28024e064b41/projects/capstone/README.md), [app](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/751eeb7654e3ccd24d14a5107a2a28024e064b41/projects/capstone/app.py), [baseline output](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/751eeb7654e3ccd24d14a5107a2a28024e064b41/projects/capstone/baseline-output.json) |
 | 6. Video 1 · AI build process · ≤6:00 | YouTube link, duration and timestamps pending |
 | 7. Video 1 transcript | Corrected transcript link pending |
 | 8. Video 2 · Technical overview · ≤10:00 | YouTube link, duration and timestamps pending |
@@ -16,7 +16,15 @@ Working manifest. Replace local repository paths with links pinned to the submis
 | 10. Video 3 · Committee presentation · ≤8:00 | YouTube link, duration and timestamps pending. Opens on the running app. |
 | 11. Video 3 transcript | Corrected transcript link pending |
 | 12. Deployed output · optional | App runs locally via the README. |
-| 13. Launch-post draft | [Local draft](docs/launch-post.md) |
-| 14. Load-bearing AI | [evidence.py](evidence.py) · `request_review()` and `validate_review()`. [Validation evidence](docs/validation-and-ai-use.md). |
+| 13. Launch-post draft | [Launch-post draft](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/751eeb7654e3ccd24d14a5107a2a28024e064b41/projects/capstone/docs/launch-post.md) |
+| 14. Load-bearing AI | [evidence.py](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/751eeb7654e3ccd24d14a5107a2a28024e064b41/projects/capstone/evidence.py) · `request_review()` and `validate_review()`. [Live response and challenge](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/751eeb7654e3ccd24d14a5107a2a28024e064b41/projects/capstone/docs/validation-and-ai-use.md#live-ai-review-record--december-2-2026). |
 
 Attach the final Markdown documents and manifest in the Brightspace assignment. Verify all links with reviewer access, retain the submission receipt, and keep the personal Edition A/B comparison with the working records.
+
+## Video evidence index · fill from the actual recordings
+
+| Video | Title and duration | Evidence timestamps |
+| --- | --- | --- |
+| 1 | Pending | Opening disclosures, actual AI prompt and response, challenge and correction, locked prediction comparison |
+| 2 | Pending | Opening disclosures, valuation-to-portfolio calculation, input failure, AI guard, run and reproduction evidence |
+| 3 | Pending | Live app and opening disclosures, matched scenarios, trade and system recommendations, reversal conditions |
