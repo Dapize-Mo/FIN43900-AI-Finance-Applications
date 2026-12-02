@@ -72,7 +72,7 @@ class CapstoneTests(unittest.TestCase):
         with patch("app.load_case", side_effect=FileNotFoundError):
             page = app.render(review=VALID_REVIEW)
             self.assertIn("Decision blocked", page)
-            self.assertNotIn("revise and re-evaluate", page)
+            self.assertNotIn("Committee evidence request", page)
 
     def test_guard_rejects_false_quote_and_wrong_shape(self):
         self.assertEqual(validate_review(json.dumps(VALID_REVIEW)), VALID_REVIEW)
@@ -108,7 +108,7 @@ class CapstoneTests(unittest.TestCase):
                     self.assertEqual(rejected.exception.code, 403)
                     with urlopen(Request(url, data=body, headers={"Origin": url}), timeout=5) as response:
                         reviewed = response.read().decode()
-                        self.assertIn("revise and re-evaluate", reviewed)
+                        self.assertIn("defer decision-use approval", reviewed)
                         self.assertIn("Committee evidence request", reviewed)
             finally:
                 server.shutdown()

@@ -26,7 +26,7 @@ December 2, 2026 reproduction check. Copied the capstone files and the five requ
 ## AI use and disposition
 
 - December 2, 2026. OpenAI Codex assisted with integrating the existing valuation and mandate, writing the Python app and tests, and drafting the documents. The snapshot figures and baseline calculation were checked by running the decision module. Oladapo’s independent assumption and recommendation review remains open.
-- Purdue GenAI Studio. The app exposes the exact prompt and returned text. It requires a verifiable downside quote, source ID, and topic supported by the excerpt before it requests topic-specific committee evidence or moves the system from defer to revise and re-evaluate. The researcher must independently verify the free-text interpretation and proposed check. A synthetic adversarial case pairs a genuine volume quote with a margin monitoring topic and the guard rejects it. [Purdue API guide](https://docs.rcac.purdue.edu/services/genai/api/).
+- Purdue GenAI Studio. The app exposes the exact prompt and returned text. It requires a verifiable downside quote, source ID, and topic supported by the excerpt before it requests topic-specific committee evidence. System approval remains deferred. A synthetic adversarial case pairs a genuine volume quote with a margin monitoring topic and the guard rejects it. [Purdue API guide](https://docs.rcac.purdue.edu/services/genai/api/).
 
 ### Live AI review record · December 2, 2026
 
@@ -43,6 +43,24 @@ Oladapo supplied the following response from the Purdue GenAI Studio API after c
 ```
 
 **Challenge and disposition.** Keep gross margin as the monitoring topic. Revise the AI's claim that a flat or improving quarterly margin falsifies the mechanism. Pricing or productivity could offset input-cost pressure, and an unmatched quarter could mix seasonality or different reporting scope into the result. The committee should request comparable-period gross margins and reconcile the movement to disclosed pricing, product mix, input costs, and productivity. Flat or improving margin weakens the modeled compression premise. If the reconciliation is unavailable, mark the causal mechanism unresolved and defer reliance on it for decision use. This challenge concerns how to interpret future evidence.
+
+**MODIFY · independent check.** PepsiCo's Form 10-Q for the 12 weeks ended June 13, 2026 shows consolidated gross margins of about 54.22% (13,111 ÷ 24,181) versus 54.66% (12,422 ÷ 22,726) in the comparable quarter. Separately, the PBNA operating-profit discussion attributes improvement to several effects, including net pricing and productivity, alongside higher commodity costs. The segment operating-profit discussion illustrates offsetting drivers. It provides no consolidated gross-margin attribution. The result is a request for a margin bridge, with allocation approval deferred. [PepsiCo Form 10-Q, checked December 2, 2026](https://www.sec.gov/Archives/edgar/data/77476/000007747626000035/pep-20260613.htm).
+
+**Codex dispositions from the development checks.** ACCEPT the baseline and matched arithmetic after recomputing the funded-minus-retain difference and comparing the clean-directory JSON. MODIFY the approval wording after finding that a source-match check could change the app's recommendation while the memo still deferred. A source match now changes the evidence request and approval stays deferred. Oladapo's independent endorsement of the assumptions and conclusions remains open.
+
+## Failure budget and cold review
+
+**GO WITH NAMED LIMITATION** for demonstrating and reviewing the dated historical scenario. **Defer system approval** for allocation decisions.
+
+| Failure | Consequence | Check and disposition |
+| --- | --- | --- |
+| Historical DCF assumptions or date are unsuitable | Share-value error flows directly into portfolio downside | Match price and date and preserve the original snapshot fingerprint. The reused Project 1 values remain working assumptions. Student acceptance for this narrowly defined historical use and a current valuation for decision use are separate pending checks. |
+| Illustrative VT moves or fees misrepresent joint repricing | Relative preference can reverse | Show the exact paired moves, costs, and break-even VT move. Restrict the claim to these scenarios. |
+| AI overstates what an observed margin can falsify | Committee may underestimate cost pressure | Match the quote and topic, inspect comparable-period drivers, and defer reliance when a bridge is unavailable. |
+
+The single October 5 closing price is carried forward from the Project 1 ledger as a cited historical observation; the capstone adds no vendor feed or price history. See the source register for provenance. Broader redistribution rights remain unverified.
+
+**Human README-only cold run pending.** Ask a reviewer to log operating system and Python version, start and finish time, commands, first failure and resolution, and where the visible result appeared. Keep the existing automated clean-directory evidence as a separate record.
 
 ## Locked Changed-Input Record
 

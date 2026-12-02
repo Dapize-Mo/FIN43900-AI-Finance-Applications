@@ -84,7 +84,7 @@ def render(review=None, message="", raw=""):
           <p>{escape(review['mechanism'])}</p>
           <blockquote>{escape(review['quote'])}</blockquote>
           <p><strong>Committee evidence request</strong> {escape(follow_up)}</p>
-          <p>System recommendation for committee review — revise and re-evaluate.
+          <p>System recommendation — defer decision-use approval pending analyst review and candidate evidence.
           Verify that the proposed check actually tests the cited mechanism.</p>
         """
     else:

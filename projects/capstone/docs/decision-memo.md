@@ -6,7 +6,7 @@
 
 ## Committee action
 
-**Keep PepsiCo on watch and retain the modeled reserve baseline.** The 52% VT, 40% LQD, 8% IEF mix passes the six Project 2 baseline checks. Its modeled expected return is 6.504% against a 6.50% hurdle, a margin of only 0.4 basis points before any incremental cost. Its modeled annualized volatility is 9.300%, and its 8% reserve-eligible sleeve is above the 3% minimum.
+**Committee ask today — retain the Meridian Foundation Reserve baseline, keep PepsiCo on watch, and defer system approval for allocation decisions.** The $100 million reserve targets a 6.50% modeled net return over rolling five-year periods, pays $750,000 quarterly, and requires 90% of assets to be redeemable within five days. The 52% VT, 40% LQD, 8% IEF mix passes the six Project 2 baseline checks. It has a modeled 6.504% expected return, a 0.4 basis-point cushion, 9.300% annualized volatility, and an 8% reserve-eligible allocation against a 3% minimum.
 
 The October 5, 2026, historical PEP close was $125.65. The Project 1 low, base, and high DCF cases imply $76.12, $117.29, and $170.22 per diluted share. Moving 2% of the $100 million portfolio from VT to PEP would produce an incremental modeled loss of approximately **$788,361**, or **0.788%** of the reserve, if PEP repriced to the low case and VT and other sleeves held flat. The 2% direct position meets the 8% issuer cap on its own. PEP has no sleeve in the configured universe, and the stress calculation establishes neither total look-through issuer exposure nor candidate compliance.
 
@@ -19,6 +19,10 @@ The October 5, 2026, historical PEP close was $125.65. The Project 1 low, base, 
 The matched comparison holds bonds and bills flat and charges the PEP alternative an illustrative 25 bp round-trip cost on the reallocated capital ($5,000). In the low PEP case, VT would have to fall about 39.67% for the alternatives to tie. The high case favors PEP within the scenario, while eligibility still blocks the trade. The pro forma PEP sleeve would need at least **7.80% annual expected return before incremental annual costs** to clear the return hurdle using the existing assumptions for the other sleeves. The DCF shocks are instantaneous and cannot supply that annual estimate.
 
 ## System recommendation
+
+The base DCF is 6.65% below the historical closing price, using the close as the denominator. At the 2% allocation the $5,000 round-trip cost is 0.5 basis points of total reserve value. If the full cost is charged in year one, the break-even PEP sleeve return for that year rises from 7.80% to 8.05%, all else equal. The year-one calculation is a cost sensitivity for the annualized hurdle.
+
+The locked 9% test widened the matched low-case shortfall to $1.77 million and the matched high-case benefit to $1.82 million. It failed the direct 8% issuer cap. The committee action remains watch. [Locked record](validation-and-ai-use.md#locked-changed-input-record)
 
 **Defer approval for decision use.** Use the prototype to show the magnitude of historical downside and to frame the evidence the committee needs. Before reconsidering the trade, require a written universe decision, current and reconciled valuation inputs, candidate return and covariance estimates, liquidity evidence, transaction costs, and issuer exposure including overlap through VT. Review these under the five-year return objective and the short-term liquidity and payout requirements.
 

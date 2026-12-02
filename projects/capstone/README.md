@@ -17,6 +17,8 @@ python projects/capstone/app.py
 
 Open [Meridian Reserve Committee Review](http://127.0.0.1:8765/). Press Ctrl+C to stop. Retain the repository layout because the app reads the Project 1 valuation snapshot and imports the Project 2 optimizer and mandate.
 
+Use the literal `127.0.0.1:8765` URL. The local app checks the host and returns 404 for the `localhost` alias.
+
 ```text
 python projects/capstone/decision.py
 python -m unittest discover -s projects/capstone -p "test_*.py"
@@ -25,6 +27,8 @@ python -m unittest discover -s projects/capstone -p "test_*.py"
 ## Evidence review
 
 Set `GENAI_API_KEY` and `GENAI_MODEL` in the launch process environment using an authorized [Purdue GenAI Studio account and model](https://docs.rcac.purdue.edu/services/genai/api/). In the app, select **Run Purdue GenAI review** and retain the exact prompt, raw response, model ID, interaction date, and analyst disposition. The request sends only two Project 1 scenario narratives. The manual route accepts the raw model response against the same prompt and guard when the API route fails. Record why the manual route was used. Keep API keys out of Git and browser form fields.
+
+[.env.example](.env.example) lists the variable names. Set them in the launch shell. The app reads the process environment.
 
 The AI proposes a monitoring check grounded in the historical downside narrative. The guard requires a matching source ID, quote, and monitoring topic. The topic determines whether the app requests comparable volumes, margin reconciliation, or working-capital turnover for committee review. The analyst verifies the interpretation and proposed falsification check. Missing or unsupported evidence leaves decision-use approval deferred.
 
