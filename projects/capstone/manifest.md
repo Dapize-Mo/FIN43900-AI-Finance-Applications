@@ -11,10 +11,10 @@ Working manifest. The written evidence links are pinned to the capstone commit c
 | 5. Runnable repository evidence | [Run instructions](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/15edd5f58cd497c3bd04b9dd108ec0c6a2def85c/projects/capstone/README.md), [app](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/15edd5f58cd497c3bd04b9dd108ec0c6a2def85c/projects/capstone/app.py), [baseline output](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/15edd5f58cd497c3bd04b9dd108ec0c6a2def85c/projects/capstone/baseline-output.json) |
 | 6. Video 1 · AI build process · ≤6:00 | YouTube link, duration and timestamps pending |
 | 7. Video 1 transcript | Corrected transcript link pending |
-| 8. Video 2 · Technical overview · ≤10:00 | YouTube link, duration and timestamps pending |
-| 9. Video 2 transcript | Corrected transcript link pending |
-| 10. Video 3 · Committee presentation · ≤8:00 | YouTube link, duration and timestamps pending. Opens on the running app. |
-| 11. Video 3 transcript | Corrected transcript link pending |
+| 8. Video 2 · Technical overview · ≤10:00 | [YouTube (unlisted)](https://youtu.be/8U3rT_eieWk) · 4:52 · timestamps in the index below |
+| 9. Video 2 transcript | Corrected English captions published on the [video](https://youtu.be/8U3rT_eieWk). Separate transcript link pending. |
+| 10. Video 3 · Committee presentation · ≤8:00 | [YouTube (unlisted)](https://youtu.be/V88dNW-OXo8) · 3:17 · timestamps in the index below. Opens on the running app. |
+| 11. Video 3 transcript | Corrected English captions published on the [video](https://youtu.be/V88dNW-OXo8). Separate transcript link pending. |
 | 12. Deployed output · optional | App runs locally via the README. |
 | 13. Launch-post draft | [Launch-post draft](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/15edd5f58cd497c3bd04b9dd108ec0c6a2def85c/projects/capstone/docs/launch-post.md) |
 | 14. Load-bearing AI | [evidence.py](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/15edd5f58cd497c3bd04b9dd108ec0c6a2def85c/projects/capstone/evidence.py) · `request_review()` and `validate_review()`. [Live response and challenge](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/15edd5f58cd497c3bd04b9dd108ec0c6a2def85c/projects/capstone/docs/validation-and-ai-use.md#live-ai-review-record--december-2-2026). |
@@ -26,5 +26,5 @@ Attach the final Markdown documents and manifest in the Brightspace assignment. 
 | Video | Title and duration | Evidence timestamps |
 | --- | --- | --- |
 | 1 | Pending | Opening disclosures, actual AI prompt and response, challenge and correction, locked prediction comparison |
-| 2 | Technical overview · 4:51 (untrimmed local take of December 3, 2026; recheck every time if the upload is trimmed) | 0:02 opening disclosures · 0:24 run instructions · 0:45 input sources · 1:04 baseline · 1:21 isolated downside · 2:00 valuation fingerprint and working status · 2:20 matched low and high cases · 2:48 return hurdle · 3:08 issuer cap vs configured universe · 3:24 calculation · 3:40 input failure tests · 3:47 AI guard · 4:04 locked 9% run · 4:22 reproduction and system limitation |
-| 3 | Pending | Live app and opening disclosures, matched scenarios, trade and system recommendations, reversal conditions |
+| 2 | Technical overview · 4:52 (untrimmed upload of the December 3, 2026 take) | 0:02 opening disclosures · 0:24 run instructions · 0:45 input sources · 1:04 baseline · 1:21 isolated downside · 2:00 valuation fingerprint and working status · 2:20 matched low and high cases · 2:48 return hurdle · 3:08 issuer cap vs configured universe · 3:24 calculation · 3:40 input failure tests · 3:47 AI guard · 4:04 locked 9% run · 4:22 reproduction and system limitation |
+| 3 | Committee presentation · 3:17 (untrimmed upload of the December 3, 2026 take) | 0:02 live app and opening disclosures · 0:43 trade recommendation · 0:50 matched low and high cases · 1:22 valuation working status · 1:40 configured universe and mandate evidence · 2:00 locked 9% result · 2:20 reversal conditions · 2:50 system recommendation |
