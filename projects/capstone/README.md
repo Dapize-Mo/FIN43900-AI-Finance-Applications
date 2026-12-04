@@ -8,12 +8,11 @@
 
 ## Run the app
 
-The capstone is on branch `fix/capstone-threaded-server`, not on `main`. Get it first:
+Get the repository; the capstone is on the default `main` branch:
 
 ```text
 git clone https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications.git
 cd FIN43900-AI-Finance-Applications
-git checkout fix/capstone-threaded-server
 ```
 
 From the repository root with Python 3.10 or later:
