@@ -24,7 +24,7 @@ python projects/capstone/decision.py
 python -m unittest discover -s projects/capstone -p "test_*.py"
 ```
 
-Recording views are at `/recording/1`, `/recording/2` and `/recording/3`. The server is threaded because an idle browser connection stalled the single-threaded version. As of December 3, 2026 the threaded server and updated recording views are committed on local branch `fix/capstone-threaded-server`, based on `codex/capstone`, and not yet pushed. All five tests pass.
+Recording views are at `/recording/1`, `/recording/2` and `/recording/3`. The server is threaded because an idle browser connection stalled the single-threaded version. As of December 3, 2026 the threaded server and updated recording views are on branch `fix/capstone-threaded-server`, based on `codex/capstone`. All five tests pass.
 
 ## Evidence review
 
