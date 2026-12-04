@@ -1,8 +1,8 @@
 # Decision memo · Meridian Foundation Reserve
 
-**AI use** — OpenAI Codex assisted with the integration, baseline testing, and this draft. Claude assisted with fixes to the app and recording pages and with video scripts. Purdue GenAI Studio's `gpt-oss:120b` proposed a gross-margin monitoring check. The validation record documents the challenge to its interpretation.
+**AI use** — OpenAI Codex assisted with the integration, baseline testing, and this draft. Claude assisted with fixes to the app and recording pages, video scripts, captions, transcripts, the manifest, and a final audit with corrections. Purdue GenAI Studio's `gpt-oss:120b` proposed a gross-margin monitoring check. The validation record documents the challenge to its interpretation.
 
-**Ownership and educational use** — Draft for independent verification and approval by Oladapo Olaniyan. The final analysis and decision are the student analyst’s responsibility. This is a course simulation for education and provides no investment advice.
+**Ownership and educational use** — The analysis and the decision are mine (Oladapo Olaniyan). This course simulation is for education and provides no investment advice.
 
 ## Committee action
 
@@ -26,6 +26,6 @@ The locked 9% test widened the matched low-case shortfall to $1.77 million and t
 
 **Defer approval for decision use.** Use the prototype to show the magnitude of historical downside and to frame the evidence the committee needs. Before reconsidering the trade, require a written universe decision, current and reconciled valuation inputs, candidate return and covariance estimates, liquidity evidence, transaction costs, and issuer exposure including overlap through VT. Review these under the five-year return objective and the short-term liquidity and payout requirements.
 
-Revisit system approval after the AI monitoring claim has been independently checked against comparable disclosures, the locked change test has been completed, and a clean reviewer can reproduce the result. The AI-selected premise determines what the committee requests next: comparable unit volume, a gross-margin reconciliation, or working-capital turnover. The threshold for revisiting the trade is a candidate portfolio that clears the mandate on credible inputs and whose downside the committee explicitly accepts.
+The locked change test is complete. Revisit system approval after a comparable-period gross-margin bridge tests the AI monitoring claim and an outside reviewer reproduces the result from a clean copy. The AI-selected premise determines what the committee requests next: comparable unit volume, a gross-margin reconciliation, or working-capital turnover. The threshold for revisiting the trade is a candidate portfolio that clears the mandate on credible inputs and whose downside the committee explicitly accepts.
 
 The DCF is a working historical artifact with assumption risk. The scenario is an instantaneous isolated repricing, with no modeled probability, dividends, fees, or correlations during the shock. Its result cannot establish present value at today’s price, portfolio volatility with PEP, or actual realized loss.

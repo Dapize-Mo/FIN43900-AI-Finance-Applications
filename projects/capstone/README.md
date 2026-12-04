@@ -2,11 +2,19 @@
 
 **Student analyst** — Oladapo Olaniyan
 
-**AI use** — OpenAI Codex assisted with design, implementation, baseline checks, and draft documentation. Claude assisted with fixes to the app and recording pages and with video scripts. Purdue GenAI Studio's `gpt-oss:120b` proposed the gross-margin monitoring check documented in the validation record.
+**AI use** — OpenAI Codex assisted with design, implementation, baseline checks, and draft documentation. Claude assisted with fixes to the app and recording pages, video scripts, captions, transcripts, the manifest, and a final audit with corrections. Purdue GenAI Studio's `gpt-oss:120b` proposed the gross-margin monitoring check documented in the validation record.
 
-**Ownership and educational use** — The final analysis and decision require Oladapo Olaniyan’s independent review and approval. This course simulation is for education and provides no investment advice.
+**Ownership and educational use** — The analysis and the decision are mine (Oladapo Olaniyan). This course simulation is for education and provides no investment advice.
 
 ## Run the app
+
+The capstone is on branch `fix/capstone-threaded-server`, not on `main`. Get it first:
+
+```text
+git clone https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications.git
+cd FIN43900-AI-Finance-Applications
+git checkout fix/capstone-threaded-server
+```
 
 From the repository root with Python 3.10 or later:
 
@@ -17,6 +25,8 @@ python projects/capstone/app.py
 
 Open [Meridian Reserve Committee Review](http://127.0.0.1:8765/). Press Ctrl+C to stop. Retain the repository layout because the app reads the Project 1 valuation snapshot and imports the Project 2 optimizer and mandate.
 
+Close any earlier copy of the app before starting a new one. On Windows a second copy can start on the same port without an error.
+
 Use the literal `127.0.0.1:8765` URL. The local app checks the host and returns 404 for the `localhost` alias.
 
 ```text
@@ -24,7 +34,7 @@ python projects/capstone/decision.py
 python -m unittest discover -s projects/capstone -p "test_*.py"
 ```
 
-Recording views are at `/recording/1`, `/recording/2` and `/recording/3`. The server is threaded because an idle browser connection stalled the single-threaded version. As of December 3, 2026 the threaded server and updated recording views are on branch `fix/capstone-threaded-server`, based on `codex/capstone`. All five tests pass.
+Recording views are at `/recording/1`, `/recording/2` and `/recording/3`. The server is threaded because an idle browser connection stalled the single-threaded version. All five tests pass.
 
 ## Evidence review
 
@@ -38,7 +48,7 @@ The app includes a historical isolated shock and matched VT-versus-PEP compariso
 
 ## Review materials
 
-- [Decision memo draft](docs/decision-memo.md)
+- [Decision memo](docs/decision-memo.md)
 - [Validation and AI-use record](docs/validation-and-ai-use.md)
 - [Launch-post draft](docs/launch-post.md)
-- [Submission manifest draft](manifest.md)
+- [Submission manifest](manifest.md)

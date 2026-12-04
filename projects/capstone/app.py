@@ -206,9 +206,9 @@ summary{{cursor:pointer;font-weight:650;padding:.65rem 0}} nav{{margin-top:1rem}
 </style></head><body><main>
 <header><h1>Meridian Reserve Committee Review</h1><p>Oladapo Olaniyan · FIN 43900</p>
 <p>Codex assisted with implementation and baseline verification. Claude assisted with fixes to the
-app and recording pages and with video scripts. Purdue GenAI Studio is the
-configured evidence-review provider. Course simulation for education. Investment decisions in the
-final submission require the student analyst’s review and ownership.</p>{recording_nav}</header>
+app and recording pages, video scripts, submission materials, and a final audit. Purdue GenAI Studio is the
+configured evidence-review provider. Course simulation for education. The analysis and the decision
+are Oladapo Olaniyan’s.</p>{recording_nav}</header>
 {recording_section}
 <section id="comparison">{decision_html}</section>
 <section id="ai-review"><h2>AI evidence review</h2>{review_html}
