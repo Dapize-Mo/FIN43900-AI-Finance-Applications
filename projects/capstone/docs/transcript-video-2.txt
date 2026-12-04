@@ -1,0 +1,23 @@
+FIN 43900 Capstone - Video 2: Technical overview
+Oladapo Olaniyan · https://youtu.be/8U3rT_eieWk · 4:52
+Corrected English captions, as published on the video.
+
+I'm Oladapo Olaniyan. OpenAI Codex and Claude assisted with the overall system. OpenAI Codex assisted with implementation and tests, and I also used Claude to fix a server issue and prepare this recording. Purdue GenAI Studio's GPT-OSS 120B model proposed a monitoring check. I'm responsible for the analysis and decision. This is for education, not investment advice.
+
+A reviewer can run this Python web app from this README. From the repository root, they install the requirements and start app.py. The same section lists the commands for the scenario calculation and tests.
+
+The price shock comes from my Project 1 valuation output and source register. The portfolio weights and mandate rules come from my Project 2 optimizer. The loader requires the valuation and the reference close to share the same October 5, 2026 date and dollar price.
+
+This is a dated historical case. The Project 2 baseline is 52% VT, 40% LQD and 8% IEF. The hypothetical moves two percentage points from VT into PepsiCo. The low valuation of $76.12 against the $125.65 close is a 39.42% price shock. On a 2% position in a $100 million reserve, holding everything else flat, there's about a $788,000 loss.
+
+I didn't see here.
+
+That's just a fingerprint. The valuation fingerprint. Yeah, this is the overall fingerprint. The fingerprint is a fingerprint of the exact valuation file used. The Project 1 output is still labeled working, not submission ready. So, I treat these values as dated assumptions. Each row applies the same VT return to both choices. The funded portfolio also pays an assumed 25 basis points on the amount reallocated. In the low case, funding PepsiCo leaves the reserve about $393,000 worse off than retaining VT. In the high case, it is about $404,000 better off. VT moves are illustrative and carry no probabilities. The proposed sleeve needs at least a 7.8% annual expected return before incremental annual costs to clear the return hurdle. An instantaneous price shock cannot supply that estimate.
+
+The 2% position passes the direct issuer limit. It is still blocked because PepsiCo is outside the configured investment universe. Passing the cap does not make it eligible. Look-through exposure, net return, liquidity and volatility remain unverified.
+
+The dollar difference is the reallocated weight times the PepsiCo move minus the VT move minus the trading cost, times the reserve value. One test changes the valuation date and confirms the loader rejects the mismatch. Another confirms a missing valuation blocks the decision. The AI guard requires a valid source, an exact quote and a matching topic. A real quote about volume cannot justify selecting gross margin. A response that passes still needs a human to review its reasoning. The README command runs five automated tests, including a Purdue request test that uses a simulated connection.
+
+Before running a 9% allocation, I predicted a smaller low-case loss and a passing issuer check. Both were wrong. The matched low-case loss was about $1.77 million, and 9% exceeds the 8% issuer cap. The universe block and unverified evidence also remain.
+
+The saved baseline and 9% outputs, with the tests, let a reviewer reproduce these results and inspect the failure conditions. This supports reviewing a historical scenario. It does not approve the system for an allocation decision.

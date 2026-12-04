@@ -1,0 +1,19 @@
+FIN 43900 Capstone - Video 3: Committee presentation
+Oladapo Olaniyan · https://youtu.be/V88dNW-OXo8 · 3:17
+Corrected English captions, as published on the video.
+
+I'm Oladapo Olaniyan. OpenAI Codex assisted with implementation and validation. I also used Claude to fix and update the recording pages and prepare my script. Purdue GenAI Studio's GPT-OSS 120B model proposed a gross-margin monitoring check. I'm responsible for the analysis and the recommendation. This is a course simulation for education, not investment advice. You're seeing the app running live on my own computer.
+
+I recommend retaining the modeled Meridian baseline and keeping PepsiCo on watch. If we funded a 2% stake from VT, the low matched case would leave the reserve about $393,000 worse off than retaining VT. The high case would leave it about $404,000 better off. These scenarios show the size of a possible trade-off under stated assumptions. They do not estimate the probability of either outcome.
+
+These use three dated historical valuations from Project 1, which is still labeled working. I accept those assumptions for this historical comparison only.
+
+I would not use them to approve a trade today. PepsiCo has no sleeve in the configured universe. A 2% direct position.
+
+A 2% direct position passes the issuer limit. We still need look-through concentration, annual return, liquidity, and volatility evidence. In the locked 9% run I showed in Video 1, the issuer limit also failed, and the low-case relative loss grew to about $1.77 million.
+
+I would revisit the trade if valuation improves enough to justify another review and the committee clears the eligibility, mandate and downside requirements.
+
+Show what would reverse each decision.
+
+I also recommend deferring approval of this system for allocation decisions. It can reproduce historical scenario exposure and identify missing evidence. Before approval, I would want current reconciled valuation inputs, a supported estimate of the candidate's risk and return, independent reproduction, and a gross-margin bridge to test the AI's monitoring claim. My request today is to keep the baseline and use this app to guide that evidence review.

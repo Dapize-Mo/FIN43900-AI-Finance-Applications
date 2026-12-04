@@ -1,0 +1,15 @@
+FIN 43900 Capstone - Video 1: How I Built It with AI
+Oladapo Olaniyan · https://youtu.be/J7ttVQ87KIY · 2:23
+Corrected English captions, as published on the video.
+
+I'm Oladapo Olaniyan. I used OpenAI Codex to help connect and test my two earlier projects. I also used Claude to fix and update the recording pages and prepare my script. I used Purdue GenAI Studio's GPT-OSS 120B model to propose a monitoring check. I'm responsible for the analysis and decision. This is a course simulation for education, not investment advice. My question was what a PepsiCo downside valuation means for a foundation reserve. I reused my Project 1 cash-flow valuation and my Project 2 Meridian reserve optimizer. I compared keeping the global equity fund VT with shifting a small slice of it to PepsiCo.
+
+This prompt asks for one downside mechanism in my low scenario, an exact quote supporting it, and an observable check that could prove it was, that could prove it wrong. It tells the model not to invent figures or recommend trades.
+
+This is the saved response. Its claim is that pricing, mix and input costs compress gross margins. The app verified the quote and matched it to the gross-margin topic. The model also said a flat or improving quarterly margin would falsify that claim.
+
+I challenged that test.
+
+Margins can stay flat while costs rise if higher pricing or productivity offsets them. So I would ask for a comparable-period margin bridge that separates pricing, mix, input costs and productivity.
+
+I changed the position funded from VT from 2% to 9%. Codex suggested scenario options and asked follow-up questions, then recorded my answers word for word. I predicted a smaller low-case loss and a passing issuer check. The prediction was committed to GitHub before the run. Both were wrong. The matched low-case shortfall grew from about $393,000 to about $1.77 million. 9% failed the 8% issuer cap. My decision is to keep PepsiCo on watch.
