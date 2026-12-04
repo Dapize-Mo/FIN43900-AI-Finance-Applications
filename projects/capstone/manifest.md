@@ -1,10 +1,10 @@
 # Capstone submission manifest · Oladapo Olaniyan
 
-Working manifest. The written evidence links are pinned to the capstone commit containing the completed locked experiment. Video URLs, durations, timestamp indices and corrected transcripts are recorded below. Add reviewer access results before submission.
+Working manifest. The written evidence links are pinned to the capstone commit containing the completed locked experiment. Video URLs, durations, timestamp indices and corrected transcripts are recorded below.
 
 | Item | Repository path or status |
 | --- | --- |
-| 1. Repository and reviewer access | [Capstone snapshot](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/tree/f4e77b2a89f285a6664c944fefdadfad16762f76/projects/capstone). Reviewer access pending. |
+| 1. Repository and reviewer access | [Capstone snapshot](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/tree/f4e77b2a89f285a6664c944fefdadfad16762f76/projects/capstone). Access checked December 4, 2026 from a command line with no sign-in: the GitHub links in this table loaded, and all three YouTube videos resolved and reported as playable. |
 | 2. Research evolution | Course architecture exempts the capstone. Editions A and B are personal records. |
 | 3. Decision memo | [Decision memo](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/f4e77b2a89f285a6664c944fefdadfad16762f76/projects/capstone/docs/decision-memo.md) |
 | 4. Validation and AI use | [Validation and AI-use record](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/f4e77b2a89f285a6664c944fefdadfad16762f76/projects/capstone/docs/validation-and-ai-use.md), [locked run output](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/f4e77b2a89f285a6664c944fefdadfad16762f76/projects/capstone/locked-9-percent-output.json) |
