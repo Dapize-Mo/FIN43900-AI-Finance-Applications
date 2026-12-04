@@ -4,11 +4,11 @@ Working manifest. The written evidence links are pinned to the capstone commit c
 
 | Item | Repository path or status |
 | --- | --- |
-| 1. Repository and reviewer access | [Capstone snapshot](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/tree/dc3fe1823072cf587e7847b3c09c7496e6b4ee09/projects/capstone). Reviewer access pending. |
+| 1. Repository and reviewer access | [Capstone snapshot](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/tree/15edd5f58cd497c3bd04b9dd108ec0c6a2def85c/projects/capstone). Reviewer access pending. |
 | 2. Research evolution | Course architecture exempts the capstone. Editions A and B are personal records. |
-| 3. Decision memo | [Decision memo](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/dc3fe1823072cf587e7847b3c09c7496e6b4ee09/projects/capstone/docs/decision-memo.md) |
-| 4. Validation and AI use | [Validation and AI-use record](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/dc3fe1823072cf587e7847b3c09c7496e6b4ee09/projects/capstone/docs/validation-and-ai-use.md), [locked run output](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/dc3fe1823072cf587e7847b3c09c7496e6b4ee09/projects/capstone/locked-9-percent-output.json) |
-| 5. Runnable repository evidence | [Run instructions](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/dc3fe1823072cf587e7847b3c09c7496e6b4ee09/projects/capstone/README.md), [app](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/dc3fe1823072cf587e7847b3c09c7496e6b4ee09/projects/capstone/app.py), [baseline output](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/dc3fe1823072cf587e7847b3c09c7496e6b4ee09/projects/capstone/baseline-output.json) |
+| 3. Decision memo | [Decision memo](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/15edd5f58cd497c3bd04b9dd108ec0c6a2def85c/projects/capstone/docs/decision-memo.md) |
+| 4. Validation and AI use | [Validation and AI-use record](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/15edd5f58cd497c3bd04b9dd108ec0c6a2def85c/projects/capstone/docs/validation-and-ai-use.md), [locked run output](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/15edd5f58cd497c3bd04b9dd108ec0c6a2def85c/projects/capstone/locked-9-percent-output.json) |
+| 5. Runnable repository evidence | [Run instructions](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/15edd5f58cd497c3bd04b9dd108ec0c6a2def85c/projects/capstone/README.md), [app](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/15edd5f58cd497c3bd04b9dd108ec0c6a2def85c/projects/capstone/app.py), [baseline output](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/15edd5f58cd497c3bd04b9dd108ec0c6a2def85c/projects/capstone/baseline-output.json) |
 | 6. Video 1 · AI build process · ≤6:00 | YouTube link, duration and timestamps pending |
 | 7. Video 1 transcript | Corrected transcript link pending |
 | 8. Video 2 · Technical overview · ≤10:00 | YouTube link, duration and timestamps pending |
@@ -16,8 +16,8 @@ Working manifest. The written evidence links are pinned to the capstone commit c
 | 10. Video 3 · Committee presentation · ≤8:00 | YouTube link, duration and timestamps pending. Opens on the running app. |
 | 11. Video 3 transcript | Corrected transcript link pending |
 | 12. Deployed output · optional | App runs locally via the README. |
-| 13. Launch-post draft | [Launch-post draft](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/dc3fe1823072cf587e7847b3c09c7496e6b4ee09/projects/capstone/docs/launch-post.md) |
-| 14. Load-bearing AI | [evidence.py](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/dc3fe1823072cf587e7847b3c09c7496e6b4ee09/projects/capstone/evidence.py) · `request_review()` and `validate_review()`. [Live response and challenge](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/dc3fe1823072cf587e7847b3c09c7496e6b4ee09/projects/capstone/docs/validation-and-ai-use.md#live-ai-review-record--december-2-2026). |
+| 13. Launch-post draft | [Launch-post draft](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/15edd5f58cd497c3bd04b9dd108ec0c6a2def85c/projects/capstone/docs/launch-post.md) |
+| 14. Load-bearing AI | [evidence.py](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/15edd5f58cd497c3bd04b9dd108ec0c6a2def85c/projects/capstone/evidence.py) · `request_review()` and `validate_review()`. [Live response and challenge](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/15edd5f58cd497c3bd04b9dd108ec0c6a2def85c/projects/capstone/docs/validation-and-ai-use.md#live-ai-review-record--december-2-2026). |
 
 Attach the final Markdown documents and manifest in the Brightspace assignment. Verify all links with reviewer access, retain the submission receipt, and keep the personal Edition A/B comparison with the working records.
 
