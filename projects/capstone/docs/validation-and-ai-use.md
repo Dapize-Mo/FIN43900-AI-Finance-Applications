@@ -26,6 +26,7 @@ December 2, 2026 reproduction check. Copied the capstone files and the five requ
 ## AI use and disposition
 
 - December 2, 2026. OpenAI Codex assisted with integrating the existing valuation and mandate, writing the Python app and tests, and drafting the documents. The snapshot figures and baseline calculation were checked by running the decision module. Oladapo’s independent assumption and recommendation review remains open.
+- December 3, 2026. Claude assisted with fixing the local server (threaded to handle idle browser connections), updating the recording pages and related README and manifest notes, drafting video scripts, and reviewing recordings. The saved baseline and locked 9% outputs were left unchanged.
 - Purdue GenAI Studio. The app exposes the exact prompt and returned text. It requires a verifiable downside quote, source ID, and topic supported by the excerpt before it requests topic-specific committee evidence. System approval remains deferred. A synthetic adversarial case pairs a genuine volume quote with a margin monitoring topic and the guard rejects it. [Purdue API guide](https://docs.rcac.purdue.edu/services/genai/api/).
 
 ### Live AI review record · December 2, 2026

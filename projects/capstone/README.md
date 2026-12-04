@@ -2,7 +2,7 @@
 
 **Student analyst** — Oladapo Olaniyan
 
-**AI use** — OpenAI Codex assisted with design, implementation, baseline checks, and draft documentation. Purdue GenAI Studio's `gpt-oss:120b` proposed the gross-margin monitoring check documented in the validation record.
+**AI use** — OpenAI Codex assisted with design, implementation, baseline checks, and draft documentation. Claude assisted with fixes to the app and recording pages and with video scripts. Purdue GenAI Studio's `gpt-oss:120b` proposed the gross-margin monitoring check documented in the validation record.
 
 **Ownership and educational use** — The final analysis and decision require Oladapo Olaniyan’s independent review and approval. This course simulation is for education and provides no investment advice.
 
@@ -23,6 +23,8 @@ Use the literal `127.0.0.1:8765` URL. The local app checks the host and returns 
 python projects/capstone/decision.py
 python -m unittest discover -s projects/capstone -p "test_*.py"
 ```
+
+Recording views are at `/recording/1`, `/recording/2` and `/recording/3`. The server is threaded because an idle browser connection stalled the single-threaded version. As of December 3, 2026 the threaded server and updated recording views are local, uncommitted changes on branch `fix/capstone-threaded-server`, and all five tests pass.
 
 ## Evidence review
 

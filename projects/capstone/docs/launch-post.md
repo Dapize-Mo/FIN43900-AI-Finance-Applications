@@ -1,6 +1,6 @@
 # What a PepsiCo valuation means for a $100 million reserve
 
-**AI use** — OpenAI Codex assisted with the Python integration, validation, and this draft. Purdue GenAI Studio's `gpt-oss:120b` proposed a gross-margin monitoring check from the valuation scenario. The validation record documents how the check was refined.
+**AI use** — OpenAI Codex assisted with the Python integration, validation, and this draft. Claude assisted with fixes to the app and recording pages and with video scripts. Purdue GenAI Studio's `gpt-oss:120b` proposed a gross-margin monitoring check from the valuation scenario. The validation record documents how the check was refined.
 
 **Ownership and educational use** — Draft for Oladapo Olaniyan’s independent review and approval. The final analysis and recommendations are the student analyst’s responsibility. This FIN 43900 simulation is for education and provides no investment advice.
 

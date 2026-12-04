@@ -26,5 +26,5 @@ Attach the final Markdown documents and manifest in the Brightspace assignment. 
 | Video | Title and duration | Evidence timestamps |
 | --- | --- | --- |
 | 1 | Pending | Opening disclosures, actual AI prompt and response, challenge and correction, locked prediction comparison |
-| 2 | Pending | Opening disclosures, valuation-to-portfolio calculation, input failure, AI guard, run and reproduction evidence |
+| 2 | Technical overview · 4:51 (untrimmed local take of December 3, 2026; recheck every time if the upload is trimmed) | 0:02 opening disclosures · 0:24 run instructions · 0:45 input sources · 1:04 baseline · 1:21 isolated downside · 2:00 valuation fingerprint and working status · 2:20 matched low and high cases · 2:48 return hurdle · 3:08 issuer cap vs configured universe · 3:24 calculation · 3:40 input failure tests · 3:47 AI guard · 4:04 locked 9% run · 4:22 reproduction and system limitation |
 | 3 | Pending | Live app and opening disclosures, matched scenarios, trade and system recommendations, reversal conditions |

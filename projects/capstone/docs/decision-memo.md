@@ -1,6 +1,6 @@
 # Decision memo · Meridian Foundation Reserve
 
-**AI use** — OpenAI Codex assisted with the integration, baseline testing, and this draft. Purdue GenAI Studio's `gpt-oss:120b` proposed a gross-margin monitoring check. The validation record documents the challenge to its interpretation.
+**AI use** — OpenAI Codex assisted with the integration, baseline testing, and this draft. Claude assisted with fixes to the app and recording pages and with video scripts. Purdue GenAI Studio's `gpt-oss:120b` proposed a gross-margin monitoring check. The validation record documents the challenge to its interpretation.
 
 **Ownership and educational use** — Draft for independent verification and approval by Oladapo Olaniyan. The final analysis and decision are the student analyst’s responsibility. This is a course simulation for education and provides no investment advice.
 

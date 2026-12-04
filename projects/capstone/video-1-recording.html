@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meridian Reserve Committee Review</title>
+<style>
+body{margin:0;background:#f4f6f4;color:#162922;font:16px/1.55 system-ui,sans-serif}
+main{max-width:58rem;margin:auto;padding:2rem 1rem 4rem}
+header,section{background:white;border:1px solid #dbe4df;border-radius:12px;padding:1.5rem;margin-bottom:1rem}
+h1,h2,p{margin-top:0} h1{line-height:1.15}
+.eyebrow,dt{color:#3c6756;font-weight:600} dl{display:flex;gap:1rem;flex-wrap:wrap}
+dl div{background:#eff5f1;border-radius:8px;padding:.6rem 1rem} dd{margin:0;font-size:1.25rem;font-weight:700}
+table{border-collapse:collapse;width:100%;margin-bottom:1rem} td,th{text-align:left;padding:.35rem;border-bottom:1px solid #dbe4df}
+.table-scroll{overflow-x:auto}
+textarea{display:block;box-sizing:border-box;width:100%;min-height:7rem;margin:.5rem 0;font:inherit}
+button{background:#145640;color:white;border:0;border-radius:5px;padding:.6rem .85rem;font:inherit;cursor:pointer}
+pre,code{white-space:pre-wrap;overflow-wrap:anywhere} a{color:#145640}
+summary{cursor:pointer;font-weight:650;padding:.65rem 0} nav{margin-top:1rem}
+</style></head><body><main>
+<header><h1>Meridian Reserve Committee Review</h1><p>Oladapo Olaniyan · FIN 43900</p>
+<p>Codex assisted with implementation and baseline verification. Purdue GenAI Studio is the
+configured evidence-review provider. Course simulation for education. Investment decisions in the
+final submission require the student analyst’s review and ownership.</p><nav aria-label="Recording steps"><a href="#comparison">1. Matched scenarios</a> · <a href="#recording">2. Recording evidence</a></nav></header>
+<section id="recording">
+        <h2>Video 1 · Build and AI review</h2><p>Offline recording view · saved capstone evidence</p>
+        <details><summary>1. Show the exact AI prompt</summary><pre>You are reviewing a historical PepsiCo downside scenario for a simulated reserve committee. The following excerpts are Project 1 model assumptions, not observed results. Identify one causal downside mechanism in P1_LOW and propose a specific observable falsification check that could distinguish it from P1_HIGH. Do not invent financial figures or recommend trades. Return only one JSON object with five nonempty string keys: source_id (must be P1_LOW), quote (an exact contiguous excerpt of at least 20 characters), mechanism, monitoring_check, and monitoring_id (unit_volume, gross_margin, or working_capital). The quote must include the corresponding phrase: North American volume, compress gross margins, or inventory and receivables.
+{
+  &quot;P1_LOW&quot;: &quot;Consumer value reset fails to restore North American volume; pricing/mix and input costs compress gross margins; slower sell-through ties up inventory and receivables; debt funding persists.&quot;,
+  &quot;P1_HIGH&quot;: &quot;Value offerings rebuild volume; stronger international mix and productivity improve gross profit and fixed-cost absorption; faster collections reduce working capital.&quot;
+}</pre></details>
+        <details><summary>2. Show the saved Purdue response</summary>
+        <p>Recorded response from GPT-OSS 120B. Quote and topic passed validation.</p>
+        <pre>{
+  &quot;source_id&quot;: &quot;P1_LOW&quot;,
+  &quot;quote&quot;: &quot;pricing/mix and input costs compress gross margins&quot;,
+  &quot;mechanism&quot;: &quot;Higher input costs combined with an unfavorable pricing/mix shift squeeze gross margins, lowering overall profitability.&quot;,
+  &quot;monitoring_check&quot;: &quot;Quarterly gross margin percentage tracking: if margins remain flat or improve, it falsifies the assumed compression in the low scenario.&quot;,
+  &quot;monitoring_id&quot;: &quot;gross_margin&quot;
+}</pre></details>
+        <details><summary>3. Show the challenge and committee follow-up</summary>
+        <p>Flat or rising margins can coexist with rising input costs if other drivers offset them.</p>
+        <p>Compare like-for-like gross margins across two reporting periods and reconcile changes to price/mix and input costs. Margin recovery weakens the compression premise.</p></details>
+        <details><summary>4. Show the locked prediction and result</summary>
+<p>The prediction was a smaller low-case loss and a passing issuer check. The saved 9% run showed a $1,770,126 matched low-case shortfall and failed the 8% issuer cap.</p>
+<p><a href="https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/faf0ea0cfc3091eb9aa252e36a94125ebfb86f74/projects/capstone/docs/validation-and-ai-use.md#student-prediction--awaiting-github-commit">Open the frozen prediction</a></p></details></section>
+<section id="comparison">
+      <p class="eyebrow">Historical case · 2026-10-05</p>
+      <h2>Keep PEP on watch. Retain the modeled baseline.</h2>
+      <p>The configured universe has no direct PEP sleeve. The proposed 2% position
+      is funded from VT for scenario analysis. The direct issuer cap check passes.</p>
+      <dl><div><dt>PEP price shock</dt><dd>-39.42%</dd></div>
+      <div><dt>Reserve impact</dt><dd>-0.788%</dd></div>
+      <div><dt>Reserve dollar impact</dt><dd>-788,361 USD</dd></div></dl>
+      <table><thead><tr><th>Sleeve</th><th>Baseline</th><th>Hypothetical</th></tr></thead>
+      <tbody><tr><th>BIL</th><td>0%</td><td>0%</td></tr><tr><th>IEF</th><td>8%</td><td>8%</td></tr><tr><th>LQD</th><td>40%</td><td>40%</td></tr><tr><th>VT</th><td>52%</td><td>50%</td></tr><tr><th>PEP</th><td>0%</td><td>2%</td></tr></tbody></table>
+      <p>Baseline mandate checks PASS. Model expected return
+      6.504%, annualized volatility 9.300%,
+      and reserve buffer 8%. The hypothetical shock holds VT
+      and the other sleeves flat and excludes fees, indirect exposure, and correlated moves.</p>
+      <h3>Matched VT funding comparison</h3>
+      <p>VT shocks are illustrative. Each row applies the same VT shock to both portfolios,
+      holds bonds and bills flat, and charges the PEP alternative
+      25 basis points on reallocated capital.
+      PEP shocks come from the DCF cases.</p>
+      <div class="table-scroll"><table><thead><tr><th>Case</th><th>VT move</th><th>PEP move</th>
+      <th>Retain return</th><th>Fund return</th><th>Fund less retain (USD)</th><th>Scenario preference</th>
+      </tr></thead><tbody><tr><th>Low</th><td>-20.0%</td><td>-39.4%</td><td>-10.40%</td><td>-10.79%</td><td>-393,361</td><td>Retain VT</td></tr><tr><th>Base</th><td>0.0%</td><td>-6.7%</td><td>0.00%</td><td>-0.14%</td><td>-138,003</td><td>Retain VT</td></tr><tr><th>High</th><td>15.0%</td><td>35.5%</td><td>7.80%</td><td>8.20%</td><td>+404,372</td><td>Fund PEP</td></tr></tbody></table></div>
+      <p>In the low PEP case, the alternatives tie at a VT price move of
+      -39.67%. A lower VT return
+      favors PEP in that scenario. The universe and mandate gates still apply.</p>
+      <p>The baseline clears the annual hurdle by 0.4 basis points.
+      The proposed sleeve needs an annual expected return of at least
+      7.80% before incremental annual costs.</p>
+      <h3>Candidate mandate evidence</h3><ul><li>Long-only and fully funded — Pass</li><li>Reserve buffer — Pass</li><li>Direct issuer limit — Pass</li><li>Configured investment universe — Blocked</li><li>Total look-through issuer exposure — Unverified</li><li>Net annual return — Unverified</li><li>Five-day liquidity — Unverified</li><li>Portfolio volatility — Unverified</li></ul>
+      <p>Historical close <a href="https://stockanalysis.com/stocks/pep/history/">$125.65</a>.
+      Low, base, and high DCF values per diluted share are $76.12,
+      $117.29, and $170.22. Project 1 artifact status
+      <strong>WORKING / NOT SUBMISSION READY</strong>.</p>
+      <details><summary>Valuation snapshot fingerprint</summary>
+      <code>80dec212e6d40ea1c122baae7ef755a5e1e8e581e17b3d53fef6f35e080f6ec0</code></details>
+    </section>
+
+</main></body></html>
