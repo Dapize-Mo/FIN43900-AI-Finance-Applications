@@ -1,4 +1,4 @@
-"""Capstone validation cases. Student analyst: Oladapo Olaniyan."""
+"""Capstone validation cases. Author: Oladapo Olaniyan."""
 
 import json
 import tempfile
@@ -12,7 +12,10 @@ from urllib.request import Request, urlopen
 from unittest.mock import patch
 
 import app
+import decision
 from decision import VALUATION, evaluate, load_case
+from src.engine import build_covariance, optimize_constrained_mix
+from src.mandate import BASE_CORRELATION, SLEEVES
 from evidence import ENDPOINT, EVIDENCE, PROMPT, request_review, validate_review
 
 VALID_REVIEW = {
@@ -60,6 +63,35 @@ class CapstoneTests(unittest.TestCase):
         self.assertAlmostEqual(scenarios["low"]["incremental_dollars"], -393361.255986, places=5)
         self.assertEqual(scenarios["low"]["preferred_in_scenario"], "Retain VT")
         self.assertEqual(scenarios["high"]["preferred_in_scenario"], "Fund PEP")
+
+    def test_trading_cost_stress(self):
+        """Cost stress: the PEP comparison at 0, 25 and 60 bp, and the baseline at 5 bp drag."""
+        case = load_case()
+        expected_low = {0: -388361.255986, 25: -393361.255986, 60: -400361.255986}
+        for bps, low_dollars in expected_low.items():
+            with patch.object(decision, "ROUND_TRIP_COST_BPS", bps):
+                result = evaluate(case)
+            low = result["matched_scenarios"]["low"]
+            # Each basis point of round-trip cost on a 2% sleeve costs the $100M reserve $200.
+            self.assertAlmostEqual(low["incremental_dollars"], low_dollars, places=5)
+            self.assertEqual(low["preferred_in_scenario"], "Retain VT")
+            self.assertEqual(result["matched_scenarios"]["base"]["preferred_in_scenario"], "Retain VT")
+            self.assertEqual(result["matched_scenarios"]["high"]["preferred_in_scenario"], "Fund PEP")
+            self.assertEqual(result["candidate_checks"]["Configured investment universe"], "Blocked")
+        # Year-one break-even rises by the full 25 bp round-trip cost: 7.80% -> 8.05%.
+        result = evaluate(case)
+        year_one = (result["candidate_required_pep_annual_return_before_cost"]
+                    + result["trade_cost_bps_on_reallocated_capital"] / 10_000)
+        self.assertAlmostEqual(year_one, 0.0805)
+        # The zero-cost baseline clears 6.50% by only 0.4 bp. At 5 bp drag the
+        # lowest-risk passing mix moves to 54% VT, 36% LQD, 10% IEF.
+        self.assertAlmostEqual(result["baseline_return_cushion_bps"], 0.4, places=6)
+        covariance = build_covariance(SLEEVES, BASE_CORRELATION)
+        stressed = optimize_constrained_mix(SLEEVES, covariance, transaction_cost_bps=5)
+        weights = dict(zip((sleeve["ticker"] for sleeve in SLEEVES), stressed["weights"]))
+        self.assertEqual(weights, {"BIL": 0, "IEF": 0.1, "LQD": 0.36, "VT": 0.54})
+        self.assertEqual(stressed["mandate_verdict"], "PASS")
+        self.assertGreater(stressed["volatility"], result["baseline_volatility"])
 
     def test_mismatched_shared_date_blocks_decision(self):
         data = json.loads(VALUATION.read_bytes())

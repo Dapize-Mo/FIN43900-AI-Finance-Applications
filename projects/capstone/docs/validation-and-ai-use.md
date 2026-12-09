@@ -23,20 +23,44 @@ The automated checks exercise the known answer, configured-universe block despit
 
 December 2, 2026 reproduction check. Copied the capstone files and the five required Project 1 and Project 2 source artifacts into an empty temporary directory. Ran the README test and baseline commands with Python 3.12.14, pandas 3.0.1, and NumPy 2.3.5 from the existing runtime. All five tests passed, and the baseline output matched the saved JSON. HTTP checks exercised the local app, while the Purdue request and response test used a mocked connection, synthetic credentials, and simulated HTTP 401. A fresh dependency install and reviewer machine run were still open on that date.
 
-December 4, 2026 fresh-copy check by Claude on the student's laptop, at commit `e409c0b`. Installed the requirements into a new virtual environment (Python 3.12.14, pandas 3.1.2, NumPy 2.5.5). All five tests passed, and the 2% and 9% runs matched both saved JSON files. A separate server on port 8791 served the home and three recording pages and accepted the saved Purdue response. First problem found: `main` does not contain the capstone, so the README now gives a checkout step. This was not an outside reviewer or a second machine.
+December 4, 2026 fresh-copy check by Claude on my laptop, at commit `e409c0b`. Installed the requirements into a new virtual environment (Python 3.12.14, pandas 3.1.2, NumPy 2.5.5). All five tests passed, and the 2% and 9% runs matched both saved JSON files. A separate server on port 8791 served the home and three recording pages and accepted the saved Purdue response. First problem found: `main` does not contain the capstone, so the README now gives a checkout step. This was not an outside reviewer or a second machine.
+
+## Trading-cost stress · December 9, 2026
+
+I ran this after my Project 2 feedback showed that the baseline clears the 6.50% hurdle by 0.4 bp only at zero cost. `test_trading_cost_stress` in `test_capstone.py` locks these results.
+
+| Round-trip cost on the 2% sleeve | Low: fund less retain | Base | High | Low / base / high preference | Universe check |
+| ---: | ---: | ---: | ---: | --- | --- |
+| 0 bp | −$388,361 | −$133,003 | +$409,372 | Retain / Retain / Fund PEP | Blocked |
+| 25 bp (memo case) | −$393,361 | −$138,003 | +$404,372 | Retain / Retain / Fund PEP | Blocked |
+| 60 bp | −$400,361 | −$145,003 | +$397,372 | Retain / Retain / Fund PEP | Blocked |
+
+Each basis point of round-trip cost on a 2% sleeve costs the $100 million reserve $200. No cost in this range changes a scenario preference or the action. Charging the full 25 bp in year one raises the PEP break-even return from 7.80% to 8.05%.
+
+The baseline is more sensitive. Using the Project 2 optimizer's cost-drag input:
+
+| Annual cost drag | Lowest-risk passing mix (VT / LQD / IEF / BIL) | Net return | Volatility |
+| ---: | --- | ---: | ---: |
+| 0 bp | 52 / 40 / 8 / 0 | 6.504% | 9.300% |
+| 5 bp | 54 / 36 / 10 / 0 | 6.500% | 9.505% |
+| 10 bp | 56 / 34 / 10 / 0 | 6.510% | 9.752% |
+| 25 bp | 60 / 34 / 6 / 0 | 6.508% | 10.337% |
+
+A mandate-passing mix exists at each tested drag, but with any real cost the 52/40/8 baseline itself no longer clears 6.50% and the passing mix carries more equity and volatility. The watch decision on PEP does not depend on which of these baselines is used, because VT still funds the 2% sleeve and the universe block applies either way.
 
 ## AI use and disposition
 
-- December 2, 2026. OpenAI Codex assisted with integrating the existing valuation and mandate, writing the Python app and tests, and drafting the documents. The snapshot figures and baseline calculation were checked by running the decision module. At that date Oladapo’s review of the assumptions and recommendation was still open; see December 4.
+- December 2, 2026. OpenAI Codex (model `gpt-6.2-sol`, session log `rollout-2026-12-02T11-52-35`, which continued through December 4; two `codex-auto-review` passes at 11:53 AM and 12:32 PM) assisted with integrating the existing valuation and mandate, writing the Python app and tests, and drafting the documents. The snapshot figures and baseline calculation were checked by running the decision module. At that date my review of the assumptions and recommendation was still open; see December 4.
 - December 3, 2026. Claude assisted with fixing the local server (threaded to handle idle browser connections), updating the recording pages and related README and manifest notes, drafting video scripts, and reviewing recordings. The saved baseline and locked 9% outputs were left unchanged. Tool: Claude Code, model `claude-sonnet-5-5`. Local speech-to-text (faster-whisper `small.en`) supported the recording review.
 - December 3–4, 2026. Claude (Claude Code, `claude-sonnet-5-5`) set YouTube upload details, corrected captions using the scripts and speech-to-text, saved the transcript files, updated the manifest links and timestamps, drafted a question to the teaching assistant about the AI-off wording, audited the submitted package, and drafted these corrections. Disposition: the prediction, saved outputs and videos were left unchanged. Caption wording was not independently verified word for word against the audio.
-- December 4, 2026. OpenAI Codex performed a final pre-submission review and assisted with the Brightspace submission. Codex model: not recorded.
-- December 4, 2026. Oladapo reviewed the written documents and accepted the recommendation: keep PepsiCo on watch, retain the baseline, and defer system approval. The Project 1 valuation inputs are accepted for this historical comparison only.
+- December 4, 2026. OpenAI Codex performed a final pre-submission review and assisted with the Brightspace submission. Codex model: `gpt-6.2-sol` (session log `rollout-2026-12-04T16-13-12`, started 4:13 PM), with two `codex-auto-review` passes over the same submission workflow at 4:16 PM.
+- December 9, 2026. Claude (Claude Code, models `claude-sonnet-5-5` then `claude-opus-5-5`) read my Project 2 feedback PDF, audited this package against it, changed third-person wording to my own voice, added the trading-cost test and the cost results above, added the numeric reversal threshold to the app's Video 3 view, and drafted the key-prompts and reflection sections and new video scripts. Disposition: I reviewed each change and reran the six tests myself before resubmitting.
+- December 4, 2026. I reviewed the written documents and accepted the recommendation: keep PepsiCo on watch, retain the baseline, and defer system approval. The Project 1 valuation inputs are accepted for this historical comparison only.
 - Purdue GenAI Studio. The app exposes the exact prompt and returned text. It requires a verifiable downside quote, source ID, and topic supported by the excerpt before it requests topic-specific committee evidence. System approval remains deferred. A synthetic adversarial case pairs a genuine volume quote with a margin monitoring topic and the guard rejects it. [Purdue API guide](https://docs.rcac.purdue.edu/services/genai/api/).
 
 ### Live AI review record · December 2, 2026
 
-Oladapo supplied the following response from the Purdue GenAI Studio API after configuring `gpt-oss:120b`. The exact request text is assembled by `PROMPT` from the two scenario narratives in [evidence.py](../evidence.py).
+I supplied the following response from the Purdue GenAI Studio API after configuring `gpt-oss:120b`. The exact request text is assembled by `PROMPT` from the two scenario narratives in [evidence.py](../evidence.py).
 
 ```json
 {
@@ -52,7 +76,40 @@ Oladapo supplied the following response from the Purdue GenAI Studio API after c
 
 **MODIFY · independent check.** PepsiCo's Form 10-Q for the 12 weeks ended June 13, 2026 shows consolidated gross margins of about 54.22% (13,111 ÷ 24,181) versus 54.66% (12,422 ÷ 22,726) in the comparable quarter. Separately, the PBNA operating-profit discussion attributes improvement to several effects, including net pricing and productivity, alongside higher commodity costs. The segment operating-profit discussion illustrates offsetting drivers. It provides no consolidated gross-margin attribution. The result is a request for a margin bridge, with allocation approval deferred. [PepsiCo Form 10-Q, checked December 2, 2026](https://www.sec.gov/Archives/edgar/data/77476/000007747626000035/pep-20260613.htm).
 
-**Codex dispositions from the development checks.** ACCEPT the baseline and matched arithmetic after recomputing the funded-minus-retain difference and comparing the clean-directory JSON. MODIFY the approval wording after finding that a source-match check could change the app's recommendation while the memo still deferred. A source match now changes the evidence request and approval stays deferred. Oladapo's independent endorsement was still open at that date; see December 4 above.
+**Codex dispositions from the development checks.** ACCEPT the baseline and matched arithmetic after recomputing the funded-minus-retain difference and comparing the clean-directory JSON. MODIFY the approval wording after finding that a source-match check could change the app's recommendation while the memo still deferred. A source match now changes the evidence request and approval stays deferred. My independent endorsement was still open at that date; see December 4 above.
+
+### Two independent systems, same task · December 9, 2026
+
+I gave the identical prompt (in `capstone-two-system-comparison.md`) to OpenAI Codex (model GPT-6.2) in a new task with no repository attached, and to Claude (model Claude Opus 5.5) in an incognito chat with no project or memory. The full replies are saved in [two-system-raw](two-system-raw/). My known answers come from `test_capstone.py`. Differences under $20 come from the rounded DCF values in the prompt ($76.12 versus $76.1212 in my file).
+
+| Item | My known answer | Codex | Claude | Disposition |
+| --- | --- | --- | --- | --- |
+| Low / base / high at 25 bp | −$393,361 / −$138,003 / +$404,372 | First run: +$6,700 / −$138,200 / +$5,700. New-task rerun: −$393,380 / −$138,068 / +$404,431 | −$393,380 / −$138,068 / +$404,430 | First Codex run REJECTED: it misapplied the VT move, flipped the low and high signs, and wrongly reported preferences flipping at 60 bp. Rerun and Claude ACCEPTED within rounding. |
+| Does any cost from 0 to 60 bp flip a preference? | No | First run: yes. Rerun: no | No | Matches my test after the rerun. |
+| Break-even PEP return, before cost / year one | 7.80% / 8.05% | First run: 6.304% / 6.554%, because it ignored that the sleeve is funded from VT. Rerun: 7.80% / 8.05% | 7.80% / 8.05% | Rerun and Claude ACCEPTED. |
+| Gross-margin claim | Overstated: pricing and productivity can offset input costs, so one flat quarter does not falsify it | Overstated: compression could come later, hit operating margin, or be masked | Overstated: the prompt never shows margin drives the low case, and quarters cannot falsify a multi-year path | All agree. Claude's point that the driver itself is unproven is stronger than mine. I keep the margin-bridge request and add: confirm the low case's margin path in the DCF first. |
+| Recommendation | Keep on watch | Keep on watch | Reject | See below. |
+| Trigger | Supported annual return ≥ 7.80% (8.05% in year one), plus universe approval | ≥ 8.05% plus universe approval (it wrote "before trading costs", which contradicts its own year-one calculation) | PEP price ≤ $108.55 (= $117.29 ÷ 1.0805) | MODIFY Claude: it treats a one-time DCF gap as an annual return, which mixes an instantaneous repricing with an annual hurdle. My memo already says the DCF shock cannot supply the annual estimate. |
+
+**Where they agreed:** Once Codex ran clean, all three answers matched on every number, on preferences not flipping across costs, and on the margin claim being overstated.
+
+**Where they differed:** Codex's first run made a sign error that would have reversed two scenario preferences. I caught it only because I had known answers. When I told Codex it was wrong, its correction got the right numbers but stated a hurdle equation that actually solves to about 14.3%, so I relied on the clean rerun instead. On judgment, Claude said reject and Codex said keep on watch. Both are defensible while PEP is outside the universe. I keep "watch" because the committee's question is whether to reconsider later, and a watch status with a numeric trigger answers that. Claude's price trigger is intuitive but conflates a one-time valuation gap with an annual return.
+
+**Effect on my decision:** None on the action. I added one evidence request: confirm in the DCF that gross-margin compression actually drives the low case before monitoring it.
+
+### Key prompts
+
+1. **Purdue GenAI Studio (`gpt-oss:120b`), evidence review.** Full text is `PROMPT` in `evidence.py` and shown in the app. It opens: “Identify one causal downside mechanism in P1_LOW and propose a specific observable falsification check that could distinguish it from P1_HIGH. Do not invent financial figures or recommend trades.” It then requires one JSON object with an exact quote of at least 20 characters. What it produced: the gross-margin response above. How I verified it: the guard checks the quote character for character and matches the topic, and I checked the claim against PepsiCo's 10-Q.
+2. **Claude, December 9 audit.** My prompt: “so look at the stuff i submited and is it better?” after giving it my Project 2 feedback. What it produced: a gap list against each feedback item. How I verified it: I read the cited lines and reran the tests after each change.
+3. **Two-system comparison.** The identical prompt I gave Codex and an incognito Claude chat is in `capstone-two-system-comparison.md`; the replies and my dispositions are in the comparison section above.
+
+### Reflection on AI use
+
+**What AI did well.** Codex wired my Project 1 valuation and Project 2 optimizer together and its matched-scenario arithmetic matched my hand formula, `0.02 × (PEP move − VT move − 0.0025)`, to the dollar. The Purdue model returned an exact quote that passed the guard on the first saved run. Claude's fresh-copy check found that `main` did not contain the capstone, which a reviewer would have hit first.
+
+**Where AI struggled.** The Purdue model overstated what a flat quarterly margin can falsify, so I rewrote the check as a comparable-period margin bridge. Codex's first approval wording let a source match change the app's recommendation while my memo still deferred, so I changed it. The AI-drafted documents described me in the third person, which my Project 2 grader flagged and I corrected here. Codex's first independent run of my comparison prompt flipped the sign on two scenarios and understated the break-even by 1.5 points. None of the tools flagged that my baseline's 0.4 bp cushion only holds at zero cost; I learned that from feedback and confirmed it with the cost test.
+
+**What I learned.** AI output was fastest to accept where I had a known answer to check it against, and least reliable on interpretation: what evidence would actually disprove a claim, and what a committee can act on.
 
 ## Failure budget and cold review
 
@@ -60,7 +117,7 @@ Oladapo supplied the following response from the Purdue GenAI Studio API after c
 
 | Failure | Consequence | Check and disposition |
 | --- | --- | --- |
-| Historical DCF assumptions or date are unsuitable | Share-value error flows directly into portfolio downside | Match price and date and preserve the original snapshot fingerprint. The reused Project 1 values remain working assumptions. Student acceptance for this narrowly defined historical use and a current valuation for decision use are separate pending checks. |
+| Historical DCF assumptions or date are unsuitable | Share-value error flows directly into portfolio downside | Match price and date and preserve the original snapshot fingerprint. The reused Project 1 values remain working assumptions. My acceptance for this narrowly defined historical use and a current valuation for decision use are separate pending checks. |
 | Illustrative VT moves or fees misrepresent joint repricing | Relative preference can reverse | Show the exact paired moves, costs, and break-even VT move. Restrict the claim to these scenarios. |
 | AI overstates what an observed margin can falsify | Committee may underestimate cost pressure | Match the quote and topic, inspect comparable-period drivers, and defer reliance when a bridge is unavailable. |
 
@@ -70,15 +127,15 @@ The single October 5 closing price is carried forward from the Project 1 ledger 
 
 ## Locked Changed-Input Record
 
-Oladapo supplied the prediction statements below. Codex suggested scenario options and asked follow-up questions, then transcribed Oladapo's answers verbatim. The prediction was [committed to GitHub and verified before the run](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/faf0ea0cfc3091eb9aa252e36a94125ebfb86f74/projects/capstone/docs/validation-and-ai-use.md).
+I supplied the prediction statements below. Codex suggested scenario options and asked follow-up questions, then transcribed my answers verbatim. The prediction was [committed to GitHub and verified before the run](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/faf0ea0cfc3091eb9aa252e36a94125ebfb86f74/projects/capstone/docs/validation-and-ai-use.md).
 
 The locked input is the scenario weight. The runner accepts `python projects/capstone/decision.py --weight-percent <locked-value>`. Its default is the 2% baseline. The known-answer and failure tests above exercise the baseline and input contract independently of the locked experiment.
 
-### Student prediction · frozen before the run
+### My prediction · frozen before the run
 
 Selected input: hypothetical PepsiCo allocation funded from VT, from 2% to 9%. All other scenario inputs are held fixed.
 
-Oladapo Olaniyan's answers, recorded verbatim:
+My answers, recorded verbatim:
 
 - Downside and upside: “we would lose alot of money. if the value goes upa nd we alocate alot we hae alot of unrealized gains. i would say invest”
 - Recommendation qualifier: “it does in my own option and i would ask them to make my rec conditional”

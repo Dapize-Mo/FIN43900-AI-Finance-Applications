@@ -1,4 +1,4 @@
-"""Local FIN 43900 committee review app. Student analyst: Oladapo Olaniyan."""
+"""Local FIN 43900 committee review app. Author: Oladapo Olaniyan."""
 
 import argparse
 import hmac
@@ -55,6 +55,9 @@ def committee_summary():
         f"<td>{item['preferred_in_scenario']}</td></tr>"
         for name, item in result["matched_scenarios"].items() if name in ("low", "high")
     )
+    hurdle = result["candidate_required_pep_annual_return_before_cost"]
+    cost = result["trade_cost_bps_on_reallocated_capital"]
+    year_one = hurdle + cost / 10_000
     return f"""
     <h2>Video 3 · Committee recommendation</h2>
     <table><thead><tr><th>Matched case, 2% from VT</th><th>Fund less retain</th>
@@ -62,8 +65,9 @@ def committee_summary():
     <p><strong>Trade decision:</strong> keep PEP on watch and retain the baseline.</p>
     <p><strong>System decision:</strong> defer approval for allocation decisions.</p>
     <details><summary>Show what would reverse each decision</summary>
-    <p>Trade: revisit after a better valuation and documented eligibility, issuer exposure, liquidity,
-    risk, return and acceptable downside.</p>
+    <p>Trade: revisit only if a supported forward estimate puts the PEP sleeve's annual expected return
+    at or above {hurdle:.2%} ({year_one:.2%} in year one with the {cost} bp round-trip cost), and PEP is
+    added to the configured universe with issuer exposure, liquidity, volatility and downside documented.</p>
     <p>System: revisit approval after current data and independent reproduction.</p></details>"""
 
 
@@ -95,6 +99,7 @@ def recording_evidence(path):
         <details><summary>1. Show the matched calculation</summary>
         <p>Reallocated weight × (PEP move − VT move − cost on reallocated capital) × reserve value.</p></details>
         <details><summary>2. Show the input and AI guard checks</summary>
+        <p>The cost test reruns the comparison at 0, 25 and 60 bp and the baseline at a 5 bp drag.</p>
         <p>The date-mismatch test blocks the decision. The AI test rejects a genuine volume quote paired with a margin topic.</p>
         <p><code>python -m unittest discover -s projects/capstone -p "test_*.py"</code></p></details>
         <details id="locked-run"><summary>3. Show the locked prediction and result</summary>
@@ -208,7 +213,7 @@ summary{{cursor:pointer;font-weight:650;padding:.65rem 0}} nav{{margin-top:1rem}
 <p>Codex assisted with implementation and baseline verification. Claude assisted with fixes to the
 app and recording pages, video scripts, submission materials, and a final audit. Purdue GenAI Studio is the
 configured evidence-review provider. Course simulation for education. The analysis and the decision
-are Oladapo Olaniyan’s.</p>{recording_nav}</header>
+are mine.</p>{recording_nav}</header>
 {recording_section}
 <section id="comparison">{decision_html}</section>
 <section id="ai-review"><h2>AI evidence review</h2>{review_html}

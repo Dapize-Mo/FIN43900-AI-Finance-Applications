@@ -1,8 +1,8 @@
 # Meridian Reserve Committee Review
 
-**Student analyst** — Oladapo Olaniyan
+**Analyst and author** — Oladapo Olaniyan
 
-**AI use** — OpenAI Codex assisted with design, implementation, baseline checks, and draft documentation. Claude assisted with fixes to the app and recording pages, video scripts, captions, transcripts, the manifest, and a final audit with corrections. Purdue GenAI Studio's `gpt-oss:120b` proposed the gross-margin monitoring check documented in the validation record.
+**AI use** — OpenAI Codex (`gpt-6.2-sol`) assisted with design, implementation, baseline checks, and draft documentation. Claude (`claude-sonnet-5-5`, `claude-opus-5-5`) assisted with fixes to the app and recording pages, video scripts, captions, transcripts, the manifest, and a final audit with corrections. Purdue GenAI Studio's `gpt-oss:120b` proposed the gross-margin monitoring check documented in the validation record.
 
 **Ownership and educational use** — The analysis and the decision are mine (Oladapo Olaniyan). This course simulation is for education and provides no investment advice.
 
@@ -33,7 +33,7 @@ python projects/capstone/decision.py
 python -m unittest discover -s projects/capstone -p "test_*.py"
 ```
 
-Recording views are at `/recording/1`, `/recording/2` and `/recording/3`. The server is threaded because an idle browser connection stalled the single-threaded version. All five tests pass.
+Recording views are at `/recording/1`, `/recording/2` and `/recording/3`. The server is threaded because an idle browser connection stalled the single-threaded version. All six tests pass, including the trading-cost stress.
 
 ## Evidence review
 

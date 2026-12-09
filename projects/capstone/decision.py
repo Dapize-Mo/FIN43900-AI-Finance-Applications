@@ -1,4 +1,4 @@
-"""FIN 43900 capstone decision model. Student analyst: Oladapo Olaniyan."""
+"""FIN 43900 capstone decision model. Author: Oladapo Olaniyan."""
 
 import argparse
 import csv

@@ -1,6 +1,6 @@
 # FIN 43900 Capstone Kickoff
 
-**Student analyst** — Oladapo Olaniyan  
+**Analyst and author** — Oladapo Olaniyan  
 **Working date** — December 2, 2026  
 **Assignment** — Integrated Financial Analysis System, 400 points, due December 10 at 11:59 p.m. as displayed in Brightspace.
 
@@ -13,7 +13,7 @@ Use the [Project 2 portfolio app](../project-2/README.md) as the base and connec
 ## Build and validate
 
 1. Trace the Project 1 output to its source inputs and identify the Project 2 scenario and mandate interfaces. Agree on the committee question and mandate boundary before implementing the allocation.
-2. Wire the valuation downside into one visible allocation decision and record the Edition A and B comparison for the student's own use. Record the inputs, units, as-of dates, source paths, and calculation. Add a known-answer calculation and a cross-component test where attractive valuation conflicts with the mandate, or a missing valuation blocks sizing.
+2. Wire the valuation downside into one visible allocation decision and record the Edition A and B comparison for my own use. Record the inputs, units, as-of dates, source paths, and calculation. Add a known-answer calculation and a cross-component test where attractive valuation conflicts with the mandate, or a missing valuation blocks sizing.
 3. Use Purdue GenAI Studio to extract and interpret scenario-relevant operating risks from supplied evidence. Use the extracted evidence in the committee review gate. Require exact supporting excerpts and valid source IDs, surface unsupported claims for review, and document one actual correction or rejection. If the API fails, preserve the exact prompt, pasted response, and validation under the brief's manual protocol.
 4. Select a material input change once the baseline and test path are established. Oladapo writes the AI-off prediction and expected decision effect and commits it to GitHub before the changed-input run. Record exact inputs, actual outputs and decision effect, and explain any divergence after the run.
 5. Cold-run the app from the README and verify that the decision, source trail, failure state, and submission links are visible to the reviewer.

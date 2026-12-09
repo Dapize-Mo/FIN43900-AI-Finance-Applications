@@ -1,3 +1,5 @@
+> **Superseded December 9, 2026.** This is the outline for the first recordings. The December 10 re-recordings follow updated scripts that add the trading-cost stress, the two-system comparison and the numeric reversal threshold. The current videos and transcripts are linked in `manifest.md`.
+
 # Capstone recording outline · Oladapo Olaniyan
 
 Open each recording on camera with the AI disclosure and educational ownership statements. Update them with your actual AI use and the conclusions you independently verified. Include captions or a transcript. Record timings and final YouTube URLs in the manifest.

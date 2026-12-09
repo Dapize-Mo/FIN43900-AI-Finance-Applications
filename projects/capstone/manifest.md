@@ -33,7 +33,7 @@ Attach the final Markdown documents and manifest in the Brightspace assignment. 
 
 | Frozen item | State |
 | --- | --- |
-| Student prediction | Frozen before the run at commit `faf0ea0cfc3091eb9aa252e36a94125ebfb86f74`. Made with disclosed Codex help. |
+| My prediction | Frozen before the run at commit `faf0ea0cfc3091eb9aa252e36a94125ebfb86f74`. Made with disclosed Codex help. |
 | 2% and 9% outputs (`baseline-output.json`, `locked-9-percent-output.json`) | Unchanged since the December 2 experiment; reproduced December 4. |
 | Videos 1–3 | Published, unlisted. Not changed after the transcripts were saved. |
 | Transcripts 1–3 | Match the published captions as of December 4. |

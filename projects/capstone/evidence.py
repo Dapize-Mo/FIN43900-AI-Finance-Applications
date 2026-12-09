@@ -1,4 +1,4 @@
-"""Purdue GenAI evidence review. Student analyst: Oladapo Olaniyan."""
+"""Purdue GenAI evidence review. Author: Oladapo Olaniyan."""
 
 import json
 import os
