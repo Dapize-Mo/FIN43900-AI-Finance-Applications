@@ -25,6 +25,8 @@ December 2, 2026 reproduction check. Copied the capstone files and the five requ
 
 December 4, 2026 fresh-copy check by Claude on my laptop, at commit `e409c0b`. Installed the requirements into a new virtual environment (Python 3.12.14, pandas 3.1.2, NumPy 2.5.5). All five tests passed, and the 2% and 9% runs matched both saved JSON files. A separate server on port 8791 served the home and three recording pages and accepted the saved Purdue response. First problem found: `main` does not contain the capstone, so the README now gives a checkout step. This was not an outside reviewer or a second machine.
 
+December 9, 2026 clean-clone check by Claude Code (model `claude-sonnet-5-5`) on my laptop, from GitHub `main` at commit `2db0174`. It cloned into a new temporary folder, used no files from my working folders, created a fresh virtual environment, and installed the requirements (Windows 11, Python 3.13.14, pandas 3.1.2, NumPy 2.5.5). All six tests passed, including the trading-cost stress. `decision.py` output matched `baseline-output.json` byte for byte. The home page and `/recording/3` returned HTTP 200 and showed "Keep PEP on watch", "788,361" and "7.80%". First failure: none. Run time: about two minutes. The clone was left unmodified and then deleted. This is an AI check on my own machine, not a human cold run.
+
 ## Trading-cost stress · December 9, 2026
 
 I ran this after my Project 2 feedback showed that the baseline clears the 6.50% hurdle by 0.4 bp only at zero cost. `test_trading_cost_stress` in `test_capstone.py` locks these results.
@@ -123,7 +125,19 @@ I gave the identical prompt (in `capstone-two-system-comparison.md`) to OpenAI C
 
 The single October 5 closing price is carried forward from the Project 1 ledger as a cited historical observation; the capstone adds no vendor feed or price history. See the source register for provenance. Broader redistribution rights remain unverified.
 
-**Human README-only cold run pending.** Ask a reviewer to log operating system and Python version, start and finish time, commands, first failure and resolution, and where the visible result appeared. Keep the existing automated clean-directory evidence as a separate record.
+**Human README-only cold run · December 9, 2026.** Jayla Parks, a friend outside the course with no finance or coding background, ran the project on her own Windows computer from the GitHub `main` README, without help from me. I asked her to type every command herself and to say if she looked anything up.
+
+| Item | Her result |
+| --- | --- |
+| Machine | Windows, Python 3.13.1 as she reported (she also ran `winget install --id Python.Python.3.12 -e`); she installed git before starting |
+| Time | 10:03 to 10:47 PM, about 44 minutes including setup |
+| Commands | `git clone …`, `cd FIN43900-AI-Finance-Applications`, `winget install --id Python.Python.3.12 -e`, `py --version`, `py -m pip install -r projects/capstone/requirements.txt`, `py projects/capstone/app.py`, `py -m unittest discover -s projects/capstone -p "test_*.py"` |
+| First failure | The README did not say which terminal to use; she found by trial and error that Windows PowerShell worked. |
+| Second failure | With Python and git installed, the README's `python …` commands did not run; she found that her machine needed `py` instead. |
+| Tests | `Ran 6 tests in 1.067s … OK` |
+| Visible result | Home page: "Keep PEP on watch. Retain the modeled baseline.", −39.42% PEP shock, −788,361 USD reserve impact, 52/40/8 baseline; matched table −393,361 / −138,003 / +404,372 and the 7.80% hurdle line. [Screenshots](cold-run/) (browser bookmarks cropped out). |
+
+**Disposition.** The model and numbers reproduced exactly on a second person's machine. Both failures were in the README, not the code, so I added a line naming the terminal and the Windows `py` launcher. Her 44 minutes, against my 15-minute estimate, mostly went to setup and those two gaps.
 
 ## Locked Changed-Input Record
 

@@ -15,7 +15,7 @@ git clone https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications.git
 cd FIN43900-AI-Finance-Applications
 ```
 
-From the repository root with Python 3.10 or later:
+From the repository root with Python 3.10 or later. Use a terminal: PowerShell on Windows, Terminal on Mac. On Windows, if `python` is not recognized, type `py` in its place in every command below (for example `py -m pip install …`).
 
 ```text
 python -m pip install -r projects/capstone/requirements.txt

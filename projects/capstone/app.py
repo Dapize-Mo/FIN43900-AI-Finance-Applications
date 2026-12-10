@@ -68,7 +68,7 @@ def committee_summary():
     <p>Trade: revisit only if a supported forward estimate puts the PEP sleeve's annual expected return
     at or above {hurdle:.2%} ({year_one:.2%} in year one with the {cost} bp round-trip cost), and PEP is
     added to the configured universe with issuer exposure, liquidity, volatility and downside documented.</p>
-    <p>System: revisit approval after current data and independent reproduction.</p></details>"""
+    <p>System: independently reproduced from a clean copy on December 9. Revisit approval after current valuation inputs and a gross-margin bridge.</p></details>"""
 
 
 def recording_evidence(path):
