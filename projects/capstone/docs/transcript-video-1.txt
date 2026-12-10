@@ -1,15 +1,15 @@
 FIN 43900 Capstone - Video 1: How I Built It with AI
-Oladapo Olaniyan · https://youtu.be/J7ttVQ87KIY · 2:23
-Corrected English captions, as published on the video.
+Oladapo Olaniyan · https://youtu.be/aNy4-h-atMw · 3:42
+Corrected English captions, as uploaded to the video on December 10, 2026.
 
-I'm Oladapo Olaniyan. I used OpenAI Codex to help connect and test my two earlier projects. I also used Claude to fix and update the recording pages and prepare my script. I used Purdue GenAI Studio's GPT-OSS 120B model to propose a monitoring check. I'm responsible for the analysis and decision. This is a course simulation for education, not investment advice. My question was what a PepsiCo downside valuation means for a foundation reserve. I reused my Project 1 cash-flow valuation and my Project 2 Meridian reserve optimizer. I compared keeping the global equity fund VT with shifting a small slice of it to PepsiCo.
+I'm Oladapo Olaniyan. This is my FIN 43900 capstone. I used OpenAI Codex to connect and test my two earlier projects, and Claude to fix the app, audit my package against my Project 2 feedback and draft scripts. Purdue GenAI Studio's GPT-OSS 120B model proposed the monitoring check. The analysis and the decision are mine. This is a course simulation, not investment advice. My question was what a PepsiCo downside valuation means for a foundation reserve. I reused my Project 1 PepsiCo valuation and my Project 2 reserve optimizer, and compared keeping a global equity fund, VT, with moving 2% of it into PepsiCo.
 
-This prompt asks for one downside mechanism in my low scenario, an exact quote supporting it, and an observable check that could prove it was, that could prove it wrong. It tells the model not to invent figures or recommend trades.
+This is the exact prompt. It asks for one downside mechanism from my low scenario, an exact quote that supports it, and a check that could prove it wrong. It tells the model not to invent numbers or recommend trades.
 
-This is the saved response. Its claim is that pricing, mix and input costs compress gross margins. The app verified the quote and matched it to the gross-margin topic. The model also said a flat or improving quarterly margin would falsify that claim.
+This is the saved Purdue response. The model said pricing, mix and input costs compress gross margins. The app checked the quote word for word and matched it to the gross-margin topic. It also claimed a flat or improving margin would disprove the idea.
 
-I challenged that test.
+I disagreed. Margins can stay flat while costs rise if pricing or productivity offsets them. So instead of trusting one quarter, I'd ask for a comparable-period margin bridge that separates pricing, mix, input costs and productivity. I checked PepsiCo's June 10-Q, and gross margin was about 54.2% versus 54.7% a year earlier, with several offsetting drivers.
 
-Margins can stay flat while costs rise if higher pricing or productivity offsets them. So I would ask for a comparable-period margin bridge that separates pricing, mix, input costs and productivity.
+I gave the same prompt to Codex and to a fresh Claude chat with no memory. Codex's first run flipped the sign on two scenarios and understated the break-even by about one and a half points. I caught that because I had known answers from my tests. On a clean rerun, both systems matched my numbers. They disagreed on the call: Claude said reject, while Codex said keep on watch. I kept watch. Claude's price trigger treated a one-time valuation gap as an annual return, and my hurdle is annual.
 
-I changed the position funded from VT from 2% to 9%. Codex suggested scenario options and asked follow-up questions, then recorded my answers word for word. I predicted a smaller low-case loss and a passing issuer check. The prediction was committed to GitHub before the run. Both were wrong. The matched low-case shortfall grew from about $393,000 to about $1.77 million. 9% failed the 8% issuer cap. My decision is to keep PepsiCo on watch.
+Before running a 9% position, I wrote my own prediction, with Codex only recording my answers, and committed it to GitHub. I predicted a smaller low-case loss and a passing issuer check. Both were wrong. The shortfall grew from about $393,000 to $1.77 million, and 9% fails the 8% issuer cap. And my reflection. What AI did well: Codex's arithmetic matched my hand formula to the dollar, and the Purdue model gave a verifiable quote. Where it struggled: the Purdue model overstated what a margin can disprove, and none of the tools flagged that my baseline only clears the hurdle at zero trading cost. I found that from my Project 2 feedback and added a cost test. My decision: keep PepsiCo on watch.

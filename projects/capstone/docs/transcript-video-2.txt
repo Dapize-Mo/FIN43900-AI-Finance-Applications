@@ -1,23 +1,23 @@
-FIN 43900 Capstone - Video 2: Technical overview
-Oladapo Olaniyan · https://youtu.be/8U3rT_eieWk · 4:52
-Corrected English captions, as published on the video.
+FIN 43900 Capstone - Video 2: Technical Overview
+Oladapo Olaniyan · https://youtu.be/sH6ddRdDzdo · 5:11
+Corrected English captions, as uploaded to the video on December 10, 2026.
 
-I'm Oladapo Olaniyan. OpenAI Codex and Claude assisted with the overall system. OpenAI Codex assisted with implementation and tests, and I also used Claude to fix a server issue and prepare this recording. Purdue GenAI Studio's GPT-OSS 120B model proposed a monitoring check. I'm responsible for the analysis and decision. This is for education, not investment advice.
+I'm Oladapo Olaniyan. Codex helped implement and test this system, Claude helped audit it and add a cost test, and Purdue's GPT-OSS 120B model proposed a monitoring check. The analysis and decision are mine. This is for education, not investment advice. A reviewer installs the requirements and starts app.py from the repository root. The same section lists the commands for the scenario run. As you can see here in the README, which details running them. In this PowerShell window, I'm gonna cd into the workspace and run python -m unittest discover -s projects /capstone -p test_*.py. And I'm gonna wait for it to run successfully. Okay, so all the tests passed. Here are the six tests passing. I'll explain what they protect as I go.
 
-A reviewer can run this Python web app from this README. From the repository root, they install the requirements and start app.py. The same section lists the commands for the scenario calculation and tests.
+The price shock comes from my Project 1 valuation and source register. The weights and mandate rules come from my Project 2 optimizer. The loader refuses to run unless the valuation and the reference close share the same October 5, 2026 date and price.
 
-The price shock comes from my Project 1 valuation output and source register. The portfolio weights and mandate rules come from my Project 2 optimizer. The loader requires the valuation and the reference close to share the same October 5, 2026 date and dollar price.
+This code is a fingerprint of the exact valuation file used, so a reviewer can confirm nothing changed. That Project 1 output is labeled working, so I treat these values as dated assumptions.
 
-This is a dated historical case. The Project 2 baseline is 52% VT, 40% LQD and 8% IEF. The hypothetical moves two percentage points from VT into PepsiCo. The low valuation of $76.12 against the $125.65 close is a 39.42% price shock. On a 2% position in a $100 million reserve, holding everything else flat, there's about a $788,000 loss.
+The Project 2 baseline is 52% VT, 40% LQD and 8% IEF. The low valuation of $76 against the $125.65 close is a 39% price shock. On a 2% position that's about a $788,000 loss, holding everything else flat.
 
-I didn't see here.
+Each row applies the same VT move to both choices, and the PepsiCo choice pays 25 basis points on the money moved. The formula is weight times PepsiCo move minus VT move minus cost, times the reserve. Let's see here, which is the matched calculation. Low case: funding PepsiCo is about $393,000 worse. High case: about $404,000 better. The VT moves are illustrative, with no probabilities.
 
-That's just a fingerprint. The valuation fingerprint. Yeah, this is the overall fingerprint. The fingerprint is a fingerprint of the exact valuation file used. The Project 1 output is still labeled working, not submission ready. So, I treat these values as dated assumptions. Each row applies the same VT return to both choices. The funded portfolio also pays an assumed 25 basis points on the amount reallocated. In the low case, funding PepsiCo leaves the reserve about $393,000 worse off than retaining VT. In the high case, it is about $404,000 better off. VT moves are illustrative and carry no probabilities. The proposed sleeve needs at least a 7.8% annual expected return before incremental annual costs to clear the return hurdle. An instantaneous price shock cannot supply that estimate.
+My Project 2 feedback said I never reported a cost run, so I added this test. At 0, 25 and 60 basis points, the low-case gap moves from $388,000 to $400,000, about $200 per basis point, and no preference flips. But the baseline is fragile: it beats the 6.5% hurdle by only 0.4 basis points at zero cost. At a 5 basis point drag, the lowest-risk passing mix becomes 54 VT, 36 LQD, 10 IEF, with higher volatility. The PepsiCo decision doesn't change because the universe block applies either way.
 
-The 2% position passes the direct issuer limit. It is still blocked because PepsiCo is outside the configured investment universe. Passing the cap does not make it eligible. Look-through exposure, net return, liquidity and volatility remain unverified.
+Over a year, the PepsiCo sleeve, as you can see on this line, would need at least 7.8% expected return to keep the reserve at its hurdle, or 8.05% in year one if the full trading cost lands then. An instantaneous price shock can't tell you that, so it's an evidence request, not an answer.
 
-The dollar difference is the reallocated weight times the PepsiCo move minus the VT move minus the trading cost, times the reserve value. One test changes the valuation date and confirms the loader rejects the mismatch. Another confirms a missing valuation blocks the decision. The AI guard requires a valid source, an exact quote and a matching topic. A real quote about volume cannot justify selecting gross margin. A response that passes still needs a human to review its reasoning. The README command runs five automated tests, including a Purdue request test that uses a simulated connection.
+The 2% position passes the issuer cap but is blocked, because PepsiCo isn't in the approved universe. Look-through exposure, return, liquidity and volatility stay unverified.
 
-Before running a 9% allocation, I predicted a smaller low-case loss and a passing issuer check. Both were wrong. The matched low-case loss was about $1.77 million, and 9% exceeds the 8% issuer cap. The universe block and unverified evidence also remain.
+One test changes the valuation date and confirms the decision is blocked. Another confirms that the AI guard rejects a real quote paired with the wrong topic.
 
-The saved baseline and 9% outputs, with the tests, let a reviewer reproduce these results and inspect the failure conditions. This supports reviewing a historical scenario. It does not approve the system for an allocation decision.
+And here's number three: at 9%, the low-case loss grew to $1.77 million, and the issuer cap failed, the opposite of my prediction. The saved outputs and tests let a reviewer reproduce this. It supports reviewing a historical scenario. It does not approve the system for live allocation. Thank you very much.

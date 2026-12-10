@@ -1,19 +1,15 @@
-FIN 43900 Capstone - Video 3: Committee presentation
-Oladapo Olaniyan · https://youtu.be/V88dNW-OXo8 · 3:17
-Corrected English captions, as published on the video.
+FIN 43900 Capstone - Video 3: Committee Presentation
+Oladapo Olaniyan · https://youtu.be/v2SkYq3pZf0 · 3:14
+Corrected English captions, as uploaded to the video on December 10, 2026.
 
-I'm Oladapo Olaniyan. OpenAI Codex assisted with implementation and validation. I also used Claude to fix and update the recording pages and prepare my script. Purdue GenAI Studio's GPT-OSS 120B model proposed a gross-margin monitoring check. I'm responsible for the analysis and the recommendation. This is a course simulation for education, not investment advice. You're seeing the app running live on my own computer.
+I'm Oladapo Olaniyan. This is the app running live on my computer. Codex helped implement it, Claude helped audit it, and Purdue's GPT-OSS 120B proposed a monitoring check. The recommendation is mine. This is a course simulation, not investment advice. I'm asking the committee for two things today.
 
-I recommend retaining the modeled Meridian baseline and keeping PepsiCo on watch. If we funded a 2% stake from VT, the low matched case would leave the reserve about $393,000 worse off than retaining VT. The high case would leave it about $404,000 better off. These scenarios show the size of a possible trade-off under stated assumptions. They do not estimate the probability of either outcome.
+Keep the Meridian baseline and keep PepsiCo on watch, and defer approving the system for allocation decisions. Here's the low and the high. If we funded a 2% stake from VT, the low case leaves the reserve about $393,000 worse than keeping VT, and the high case leaves it about $404,000 better. These show the size of the trade-offs. They don't show which is more likely.
 
-These use three dated historical valuations from Project 1, which is still labeled working. I accept those assumptions for this historical comparison only.
+This is the matched VT funding comparison. Here's the candidate mandate evidence.
 
-I would not use them to approve a trade today. PepsiCo has no sleeve in the configured universe. A 2% direct position.
+These numbers are computed live from my Project 1 valuation and Project 2 optimizer. Here's why I won't approve the trade: PepsiCo isn't in the approved universe. The 2% position passes the issuer cap, but we have no evidence yet on look-through exposure, annual return, liquidity or volatility. The baseline right here, as this line states, the baseline clears the annual hurdle by 0.4 basis points. One more risk. Our baseline beats the 6.5% hurdle by only 0.4 basis points, and only with zero trading cost. With a 5 basis point cost, the passing mix shifts to 54% VT with more volatility. That doesn't change today's decision, but the committee should know that the baseline has almost no cushion.
 
-A 2% direct position passes the issuer limit. We still need look-through concentration, annual return, liquidity, and volatility evidence. In the locked 9% run I showed in Video 1, the issuer limit also failed, and the low-case relative loss grew to about $1.77 million.
+This is exactly what would change my mind. I'd revisit the trade only if a supported forward estimate puts PepsiCo's expected return at or above 7.8% a year, or 8.05% in the first year after trading costs, and the committee adds PepsiCo to the approved universe with exposure, liquidity, volatility and downside documented. At 9%, the position also breaks the 8% issuer cap, so size is at or below 8 dollars, or size at or below 8%. For the system itself, a friend outside the course already reproduced it from a clean copy on her own laptop, and her two setup problems are now fixed in the README. I'd still approve it for decisions only after current, reconciled valuation inputs and a gross-margin bridge that tests the AI's monitoring claim.
 
-I would revisit the trade if valuation improves enough to justify another review and the committee clears the eligibility, mandate and downside requirements.
-
-Show what would reverse each decision.
-
-I also recommend deferring approval of this system for allocation decisions. It can reproduce historical scenario exposure and identify missing evidence. Before approval, I would want current reconciled valuation inputs, a supported estimate of the candidate's risk and return, independent reproduction, and a gross-margin bridge to test the AI's monitoring claim. My request today is to keep the baseline and use this app to guide that evidence review.
+So today: keep the baseline, keep PepsiCo on watch, defer system approval, and use this app to guide the evidence review. Thank you.

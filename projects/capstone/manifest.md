@@ -1,23 +1,23 @@
 # Capstone submission manifest · Oladapo Olaniyan
 
-The written evidence links are pinned to the corrected capstone commit of December 4, 2026; the locked prediction keeps its own earlier commit. Video URLs, durations, timestamp indices and corrected transcripts are recorded below.
+The written evidence links point to the `main` branch, which holds the final December 10, 2026 version; the locked prediction keeps its own earlier commit. The three videos were re-recorded and uploaded on December 10, 2026 after my Project 2 feedback. Video URLs, durations, timestamp indices and corrected transcripts are recorded below.
 
 | Item | Repository path or status |
 | --- | --- |
-| 1. Repository and reviewer access | [Capstone snapshot](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/tree/3285627919c8bf878fccb2bbe53793f481f4b3fd/projects/capstone). Access checked December 4, 2026 from a command line with no sign-in: the GitHub links in this table loaded, and all three YouTube videos resolved and reported as playable. In a signed-out browser the same day, each video started playing and carried English (US) captions matching its transcript file. |
+| 1. Repository and reviewer access | [Capstone on `main`](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/tree/main/projects/capstone). The repository is public. On December 9, 2026 a friend outside the course ran it from a clean clone of `main` using only the README (see the validation record). |
 | 2. Research evolution | Course architecture exempts the capstone. Editions A and B are personal records. |
-| 3. Decision memo | [Decision memo](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/3285627919c8bf878fccb2bbe53793f481f4b3fd/projects/capstone/docs/decision-memo.md) |
-| 4. Validation and AI use | [Validation and AI-use record](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/3285627919c8bf878fccb2bbe53793f481f4b3fd/projects/capstone/docs/validation-and-ai-use.md), [locked run output](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/3285627919c8bf878fccb2bbe53793f481f4b3fd/projects/capstone/locked-9-percent-output.json) |
-| 5. Runnable repository evidence | [Run instructions](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/3285627919c8bf878fccb2bbe53793f481f4b3fd/projects/capstone/README.md), [app](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/3285627919c8bf878fccb2bbe53793f481f4b3fd/projects/capstone/app.py), [baseline output](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/3285627919c8bf878fccb2bbe53793f481f4b3fd/projects/capstone/baseline-output.json) |
-| 6. Video 1 · AI build process · ≤6:00 | [YouTube (unlisted)](https://youtu.be/J7ttVQ87KIY) · 2:23 · timestamps in the index below |
-| 7. Video 1 transcript | [Corrected transcript](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/3285627919c8bf878fccb2bbe53793f481f4b3fd/projects/capstone/docs/transcript-video-1.txt). Same text as the English captions on the [video](https://youtu.be/J7ttVQ87KIY). |
-| 8. Video 2 · Technical overview · ≤10:00 | [YouTube (unlisted)](https://youtu.be/8U3rT_eieWk) · 4:52 · timestamps in the index below |
-| 9. Video 2 transcript | [Corrected transcript](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/3285627919c8bf878fccb2bbe53793f481f4b3fd/projects/capstone/docs/transcript-video-2.txt). Same text as the English captions on the [video](https://youtu.be/8U3rT_eieWk). |
-| 10. Video 3 · Committee presentation · ≤8:00 | [YouTube (unlisted)](https://youtu.be/V88dNW-OXo8) · 3:17 · timestamps in the index below. Opens on the running app. |
-| 11. Video 3 transcript | [Corrected transcript](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/3285627919c8bf878fccb2bbe53793f481f4b3fd/projects/capstone/docs/transcript-video-3.txt). Same text as the English captions on the [video](https://youtu.be/V88dNW-OXo8). |
+| 3. Decision memo | [Decision memo](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/main/projects/capstone/docs/decision-memo.md) |
+| 4. Validation and AI use | [Validation and AI-use record](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/main/projects/capstone/docs/validation-and-ai-use.md), [locked run output](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/main/projects/capstone/locked-9-percent-output.json) |
+| 5. Runnable repository evidence | [Run instructions](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/main/projects/capstone/README.md), [app](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/main/projects/capstone/app.py), [baseline output](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/main/projects/capstone/baseline-output.json) |
+| 6. Video 1 · AI build process · ≤6:00 | [YouTube (unlisted)](https://youtu.be/aNy4-h-atMw) · 3:42 · timestamps in the index below |
+| 7. Video 1 transcript | [Corrected transcript](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/main/projects/capstone/docs/transcript-video-1.txt). Same text as the English captions on the [video](https://youtu.be/aNy4-h-atMw). |
+| 8. Video 2 · Technical overview · ≤10:00 | [YouTube (unlisted)](https://youtu.be/sH6ddRdDzdo) · 5:11 · timestamps in the index below |
+| 9. Video 2 transcript | [Corrected transcript](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/main/projects/capstone/docs/transcript-video-2.txt). Same text as the English captions on the [video](https://youtu.be/sH6ddRdDzdo). |
+| 10. Video 3 · Committee presentation · ≤8:00 | [YouTube (unlisted)](https://youtu.be/v2SkYq3pZf0) · 3:14 · timestamps in the index below. Opens on the running app. |
+| 11. Video 3 transcript | [Corrected transcript](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/main/projects/capstone/docs/transcript-video-3.txt). Same text as the English captions on the [video](https://youtu.be/v2SkYq3pZf0). |
 | 12. Deployed output · optional | App runs locally via the README. |
-| 13. Launch-post draft | [Launch-post draft](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/3285627919c8bf878fccb2bbe53793f481f4b3fd/projects/capstone/docs/launch-post.md) |
-| 14. Load-bearing AI | [evidence.py](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/3285627919c8bf878fccb2bbe53793f481f4b3fd/projects/capstone/evidence.py) · `request_review()` and `validate_review()`. [Live response and challenge](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/3285627919c8bf878fccb2bbe53793f481f4b3fd/projects/capstone/docs/validation-and-ai-use.md#live-ai-review-record--december-2-2026). |
+| 13. Launch-post draft | [Launch-post draft](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/main/projects/capstone/docs/launch-post.md) |
+| 14. Load-bearing AI | [evidence.py](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/main/projects/capstone/evidence.py) · `request_review()` and `validate_review()`. [Live response and challenge](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/main/projects/capstone/docs/validation-and-ai-use.md#live-ai-review-record--december-2-2026). |
 
 Attach the final Markdown documents and manifest in the Brightspace assignment. Verify all links with reviewer access, retain the submission receipt, and keep the personal Edition A/B comparison with the working records.
 
@@ -25,9 +25,9 @@ Attach the final Markdown documents and manifest in the Brightspace assignment. 
 
 | Video | Title and duration | Evidence timestamps |
 | --- | --- | --- |
-| 1 | How I Built It with AI · 2:23 | 0:02 opening disclosures · 0:26 question and reused projects · 0:43 exact AI prompt · 1:02 saved Purdue response · 1:24 challenge and committee follow-up · 1:47 locked 9% prediction · 2:02 result and decision |
-| 2 | Technical overview · 4:52 (untrimmed upload of the December 3, 2026 take) | 0:02 opening disclosures · 0:24 run instructions · 0:45 input sources · 1:04 baseline · 1:21 isolated downside · 2:00 valuation fingerprint and working status · 2:20 matched low and high cases · 2:48 return hurdle · 3:08 issuer cap vs configured universe · 3:24 calculation · 3:40 input failure tests · 3:47 AI guard · 4:04 locked 9% run · 4:22 reproduction and system limitation |
-| 3 | Committee presentation · 3:17 (untrimmed upload of the December 3, 2026 take) | 0:02 live app and opening disclosures · 0:43 trade recommendation · 0:50 matched low and high cases · 1:22 valuation working status · 1:40 configured universe and mandate evidence · 2:00 locked 9% result · 2:20 reversal conditions · 2:50 system recommendation |
+| 1 | How I Built It with AI · 3:42 | 0:03 opening disclosures · 0:32 question and reused projects · 0:54 exact AI prompt · 1:14 saved Purdue response · 1:36 challenge, margin bridge and 10-Q check · 2:14 two-system comparison (Codex and Claude) · 2:52 locked 9% prediction and result · 3:13 reflection on AI use and decision |
+| 2 | Technical overview · 5:11 | 0:04 opening disclosures · 0:22 README run instructions · 0:34 live test run, six tests pass · 1:12 input sources and date check · 1:36 valuation fingerprint · 1:51 baseline and isolated downside · 2:21 matched calculation and low/high cases · 3:00 trading-cost stress · 3:46 return hurdle · 4:09 issuer cap vs configured universe · 4:29 input and AI-guard tests · 4:45 locked 9% run and system limitation |
+| 3 | Committee presentation · 3:14 | 0:03 live app and opening disclosures · 0:22 committee ask · 0:41 matched low and high cases · 1:06 live comparison and mandate evidence · 1:36 0.4 bp cushion and cost risk · 2:10 numeric reversal trigger (7.8% / 8.05%) · 2:42 independent reproduction and system recommendation · 3:03 close |
 
 ## Frozen-file checklist
 
@@ -35,6 +35,6 @@ Attach the final Markdown documents and manifest in the Brightspace assignment. 
 | --- | --- |
 | My prediction | Frozen before the run at commit `faf0ea0cfc3091eb9aa252e36a94125ebfb86f74`. Made with disclosed Codex help. |
 | 2% and 9% outputs (`baseline-output.json`, `locked-9-percent-output.json`) | Unchanged since the December 2 experiment; reproduced December 4. |
-| Videos 1–3 | Published, unlisted. Not changed after the transcripts were saved. |
-| Transcripts 1–3 | Match the published captions as of December 4. |
-| README, decision memo, validation record, launch post, manifest | Final version is the commit linked in this manifest. |
+| Videos 1–3 | Re-recorded and published, unlisted, December 10, 2026, with English captions uploaded from the transcript files. The December 4 versions were deleted. |
+| Transcripts 1–3 | Same text as the captions uploaded December 10. |
+| README, decision memo, validation record, launch post, manifest | Final version is on `main` as of the Brightspace resubmission. |
