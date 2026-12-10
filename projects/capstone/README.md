@@ -41,7 +41,7 @@ Set `GENAI_API_KEY` and `GENAI_MODEL` in the launch process environment using an
 
 [.env.example](.env.example) lists the variable names. Set them in the launch shell. The app reads the process environment.
 
-The AI proposes a monitoring check grounded in the historical downside narrative. The guard requires a matching source ID, quote, and monitoring topic. The topic determines whether the app requests comparable volumes, margin reconciliation, or working-capital turnover for committee review. The analyst verifies the interpretation and proposed falsification check. Missing or unsupported evidence leaves decision-use approval deferred.
+The AI proposes a monitoring check grounded in the historical downside narrative. The guard requires a matching source ID, quote, and monitoring topic. The topic determines whether the app requests comparable volumes, margin reconciliation, or working-capital turnover for committee review. I verify the interpretation and the proposed falsification check. Missing or unsupported evidence leaves decision-use approval deferred.
 
 The app includes a historical isolated shock and matched VT-versus-PEP comparisons with explicit funding costs. It displays the candidate's annual return hurdle separately from the instantaneous scenario shocks.
 

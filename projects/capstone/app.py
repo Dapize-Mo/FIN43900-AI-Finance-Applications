@@ -134,8 +134,9 @@ def show_decision():
     return f"""
       <p class="eyebrow">Historical case · {escape(case['as_of'])}</p>
       <h2>{escape(result['action'])}</h2>
-      <p>The configured universe has no direct PEP sleeve. The proposed 2% position
-      is funded from VT for scenario analysis. The direct issuer cap check passes.</p>
+      <p>The configured universe {'includes' if result['configured_universe_contains_pep'] else 'has no'} direct PEP sleeve.
+      The proposed {result['candidate_weights']['PEP']:.0%} position is funded from VT for scenario analysis.
+      The direct issuer cap check {'passes' if result['direct_issuer_cap_pass'] else 'fails'}.</p>
       <dl><div><dt>PEP price shock</dt><dd>{result['pep_downside_shock']:.2%}</dd></div>
       <div><dt>Reserve impact</dt><dd>{result['reserve_impact']:.3%}</dd></div>
       <div><dt>Reserve dollar impact</dt><dd>{result['reserve_impact_dollars']:,.0f} USD</dd></div></dl>

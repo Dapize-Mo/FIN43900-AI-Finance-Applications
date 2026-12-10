@@ -29,6 +29,14 @@ Attach the final Markdown documents and manifest in the Brightspace assignment. 
 | 2 | Technical overview · 5:11 | 0:04 opening disclosures · 0:22 README run instructions · 0:34 live test run, six tests pass · 1:12 input sources and date check · 1:36 valuation fingerprint · 1:51 baseline and isolated downside · 2:21 matched calculation and low/high cases · 3:00 trading-cost stress · 3:46 return hurdle · 4:09 issuer cap vs configured universe · 4:29 input and AI-guard tests · 4:45 locked 9% run and system limitation |
 | 3 | Committee presentation · 3:14 | 0:03 live app and opening disclosures · 0:22 committee ask · 0:41 matched low and high cases · 1:06 live comparison and mandate evidence · 1:36 0.4 bp cushion and cost risk · 2:10 numeric reversal trigger (7.8% / 8.05%) · 2:42 independent reproduction and system recommendation · 3:03 close |
 
+## Corrections to spoken statements
+
+The videos are kept as recorded; the transcripts match what I said. Two spoken lines are less precise than the written record, which governs:
+
+- **Video 1, about 2:52.** I say Codex was "only recording my answers" for the locked prediction. The complete account is in the [Locked Changed-Input Record](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/main/projects/capstone/docs/validation-and-ai-use.md#locked-changed-input-record): Codex also suggested scenario options and asked follow-up questions, then transcribed my answers verbatim.
+- **Video 1, about 3:25, and Video 3, about 1:45.** I say the baseline clears the hurdle "only at zero trading cost." Precisely, the 6.504% baseline absorbs at most 0.4 bp of annual cost drag before it falls below 6.50%; the 5 bp stress result is unchanged.
+- **Video 3, about 2:34.** I say "8 dollars" and correct it on camera to 8%.
+
 ## Frozen-file checklist
 
 | Frozen item | State |

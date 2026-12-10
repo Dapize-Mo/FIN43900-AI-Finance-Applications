@@ -63,6 +63,13 @@ class CapstoneTests(unittest.TestCase):
         self.assertAlmostEqual(scenarios["low"]["incremental_dollars"], -393361.255986, places=5)
         self.assertEqual(scenarios["low"]["preferred_in_scenario"], "Retain VT")
         self.assertEqual(scenarios["high"]["preferred_in_scenario"], "Fund PEP")
+        self.assertAlmostEqual(scenarios["high"]["incremental_dollars"], 404371.931046, places=5)
+        self.assertAlmostEqual(result["baseline_expected_return"], 0.06504, places=6)
+        self.assertAlmostEqual(result["baseline_volatility"], 0.0930046, places=6)
+        locked = evaluate(case, 0.09)
+        self.assertAlmostEqual(locked["matched_scenarios"]["low"]["incremental_dollars"], -1770125.651937, places=5)
+        self.assertFalse(locked["direct_issuer_cap_pass"])
+        self.assertEqual(locked["candidate_checks"]["Direct issuer limit"], "Fail")
 
     def test_trading_cost_stress(self):
         """Cost stress: the PEP comparison at 0, 25 and 60 bp, and the baseline at 5 bp drag."""
