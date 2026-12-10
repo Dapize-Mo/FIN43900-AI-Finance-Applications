@@ -31,7 +31,7 @@ Attach the final Markdown documents and manifest in the Brightspace assignment. 
 
 ## Corrections to spoken statements
 
-The videos are kept as recorded; the transcripts match what I said. Two spoken lines are less precise than the written record, which governs:
+The videos are kept as recorded; the transcripts match what I said. Three spoken lines are less precise than the written record, which governs:
 
 - **Video 1, about 2:52.** I say Codex was "only recording my answers" for the locked prediction. The complete account is in the [Locked Changed-Input Record](https://github.com/Dapize-Mo/FIN43900-AI-Finance-Applications/blob/main/projects/capstone/docs/validation-and-ai-use.md#locked-changed-input-record): Codex also suggested scenario options and asked follow-up questions, then transcribed my answers verbatim.
 - **Video 1, about 3:25, and Video 3, about 1:45.** I say the baseline clears the hurdle "only at zero trading cost." Precisely, the 6.504% baseline absorbs at most 0.4 bp of annual cost drag before it falls below 6.50%; the 5 bp stress result is unchanged.

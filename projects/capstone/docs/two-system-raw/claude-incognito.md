@@ -1,6 +1,6 @@
 # Claude, incognito chat (no project, no memory) · December 9, 2026 · tool: Claude, model Claude Opus 5.5
 
-Reply to the identical prompt in capstone-two-system-comparison.md, pasted verbatim.
+Reply to the identical prompt in [prompt.md](prompt.md), pasted verbatim.
 
 ---
 
